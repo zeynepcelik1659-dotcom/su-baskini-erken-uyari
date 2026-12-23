@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 330" role="img" aria-label="Kompakt maketin yerçekimli su yolu">
+<style>
+.zbg{fill:var(--z-bg,#ffffff)}
+.zt{fill:var(--z-ink,#1c2630);font-family:"IBM Plex Sans","Segoe UI",Arial,sans-serif;font-size:12.5px}
+.zts{fill:var(--z-muted,#55687a);font-family:"IBM Plex Sans","Segoe UI",Arial,sans-serif;font-size:11px}
+.ztb{font-weight:700}
+.ztm{font-family:"IBM Plex Mono",Consolas,monospace;font-size:11px;fill:var(--z-ink,#1c2630)}
+.zl{stroke:var(--z-ink,#1c2630);stroke-width:1.4;fill:none}
+.zlm{stroke:var(--z-muted,#8a99a8);stroke-width:1;fill:none}
+.zlk{stroke:var(--z-muted,#8a99a8);stroke-width:1;fill:none;stroke-dasharray:4 3}
+.zdim{stroke:var(--z-dim,#c2410c);stroke-width:1;fill:none}
+.zdt{fill:var(--z-dim,#c2410c);font-family:"IBM Plex Mono",Consolas,monospace;font-size:11px}
+.zkutu{fill:var(--z-kutu,#dbe9f3);fill-opacity:.55;stroke:var(--z-ink,#1c2630);stroke-width:1.2}
+.zxps{fill:var(--z-xps,#e9e1cf);stroke:var(--z-muted,#8a99a8);stroke-width:1}
+.zyol{fill:var(--z-yol,#4a5058);stroke:none}
+.zyol2{fill:var(--z-yol2,#8b939c);stroke:none}
+.zsu{fill:var(--z-su,#2f86d8);fill-opacity:.45}
+.zsul{stroke:var(--z-su,#2f86d8);stroke-width:2.4;fill:none}
+.zsul2{stroke:var(--z-su2,#12a6a0);stroke-width:2.4;fill:none}
+.zbeyaz{fill:var(--z-parca,#ffffff);stroke:var(--z-ink,#1c2630);stroke-width:1}
+.zsari{fill:var(--z-sari,#f0b429);stroke:var(--z-ink,#1c2630);stroke-width:1}
+.zkir{fill:var(--z-kir,#d9443a)}
+.zpcb{fill:var(--z-pcb,#1f6fb8);stroke:var(--z-ink,#1c2630);stroke-width:1}
+.zkop{fill:var(--z-kopru,#b9bcb8);stroke:var(--z-ink,#1c2630);stroke-width:1}
+.zkart{fill:var(--z-kart,#e4efe0);stroke:var(--z-ink,#1c2630);stroke-width:1.4}
+.zbox{fill:var(--z-box,#f4f7f9);stroke:var(--z-ink,#1c2630);stroke-width:1.2}
+.zbox2{fill:var(--z-box2,#eaf2fb);stroke:var(--z-ink,#1c2630);stroke-width:1.2}
+.zv12{stroke:var(--z-v12,#c92a2a);stroke-width:2.2;fill:none}
+.zv5{stroke:var(--z-v5,#e8590c);stroke-width:2.2;fill:none}
+.zgnd{stroke:var(--z-gnd,#1c2630);stroke-width:2.2;fill:none}
+.zsig{stroke:var(--z-sig,#1971c2);stroke-width:1.8;fill:none;stroke-dasharray:6 3}
+.zload{stroke:var(--z-load,#868e96);stroke-width:2.2;fill:none}
+.zpad{fill:var(--z-pad,#c8a24a);stroke:var(--z-ink,#1c2630);stroke-width:.6}
+.zdot{fill:var(--z-ink,#1c2630)}
+.zno{fill:var(--z-no,#0d67b3)}
+.znot{fill:#ffffff;font-family:"IBM Plex Sans","Segoe UI",Arial,sans-serif;font-size:10.5px;font-weight:700}
+.zok{fill:var(--z-ink,#1c2630)}
+</style>
+<rect class="zbg" x="0" y="0" width="1000" height="330"/>
+<text x="20.0" y="26.0" class="zt ztb" text-anchor="start">Su yolu: pompasız, yerçekimli, 0,5 L · ok yönü suyun akışı · numaralar 3D rehberdeki parçalar</text>
+<rect x="20.0" y="50.0" width="175.0" height="95.0" rx="8" class="zbox2"/>
+<text x="107.5" y="72.0" class="zt ztb" text-anchor="middle">20 · Mariotte şişesi</text>
+<text x="107.5" y="90.0" class="zts" text-anchor="middle">0,5 L, rafın üstünde</text>
+<text x="107.5" y="105.0" class="zts" text-anchor="middle">sabit basınç</text>
+<text x="107.5" y="120.0" class="zts" text-anchor="middle">(hava borusu sayesinde)</text>
+<rect x="225.0" y="50.0" width="150.0" height="95.0" rx="8" class="zbox"/>
+<text x="300.0" y="72.0" class="zt ztb" text-anchor="middle">21 · yağış musluğu</text>
+<text x="300.0" y="90.0" class="zts" text-anchor="middle">3 işaretli konum:</text>
+<text x="300.0" y="105.0" class="zts" text-anchor="middle">0,03 · 0,14 · 0,22 L/dk</text>
+<rect x="405.0" y="50.0" width="140.0" height="95.0" rx="8" class="zbox"/>
+<text x="475.0" y="72.0" class="zt ztb" text-anchor="middle">22 · yağmur başlığı</text>
+<text x="475.0" y="90.0" class="zts" text-anchor="middle">delikli tava,</text>
+<text x="475.0" y="105.0" class="zts" text-anchor="middle">arka kaldırımda</text>
+<rect x="575.0" y="50.0" width="150.0" height="95.0" rx="8" class="zbox"/>
+<text x="650.0" y="72.0" class="zt ztb" text-anchor="middle">13 · yağmur sensörü</text>
+<text x="650.0" y="90.0" class="zts" text-anchor="middle">başlığın altında, eğik;</text>
+<text x="650.0" y="105.0" class="zts" text-anchor="middle">su hendeğe akar</text>
+<rect x="755.0" y="50.0" width="225.0" height="95.0" rx="8" class="zbox2"/>
+<text x="867.5" y="72.0" class="zt ztb" text-anchor="middle">Alt geçit (hendek)</text>
+<text x="867.5" y="90.0" class="zts" text-anchor="middle">rampadan iner, çukurda birikir</text>
+<text x="867.5" y="105.0" class="zts" text-anchor="middle">15 mm ≈ 0,11 L · 30 mm ≈ 0,29 L</text>
+<rect x="755.0" y="195.0" width="225.0" height="95.0" rx="8" class="zbox"/>
+<text x="867.5" y="217.0" class="zt ztb" text-anchor="middle">23 · tahliye ızgarası + 4 mm ek</text>
+<text x="867.5" y="235.0" class="zts" text-anchor="middle">en alçak noktada, tabandan</text>
+<text x="867.5" y="250.0" class="zts" text-anchor="middle">yerçekimiyle aşağı</text>
+<rect x="500.0" y="195.0" width="220.0" height="95.0" rx="8" class="zbox"/>
+<text x="610.0" y="217.0" class="zt ztb" text-anchor="middle">24 · tahliye musluğu</text>
+<text x="610.0" y="235.0" class="zts" text-anchor="middle">kapasite ayarı (≈ 0,03 L/dk)</text>
+<text x="610.0" y="250.0" class="zts" text-anchor="middle">kalibrasyonda kapalı</text>
+<rect x="240.0" y="195.0" width="225.0" height="95.0" rx="8" class="zbox2"/>
+<text x="352.5" y="217.0" class="zt ztb" text-anchor="middle">25 · toplama kabı</text>
+<text x="352.5" y="235.0" class="zts" text-anchor="middle">alçakta, ≈ 1 L</text>
+<text x="352.5" y="250.0" class="zts" text-anchor="middle">deney sonunda şişeye dökülür</text>
+<line x1="195.0" y1="97.0" x2="225.0" y2="97.0" class="zsul"/>
+<polygon points="225.0,97.0 219.0,100.0 219.0,94.0" class="zok"/>
+<line x1="375.0" y1="97.0" x2="405.0" y2="97.0" class="zsul"/>
+<polygon points="405.0,97.0 399.0,100.0 399.0,94.0" class="zok"/>
+<line x1="545.0" y1="97.0" x2="575.0" y2="97.0" class="zsul"/>
+<polygon points="575.0,97.0 569.0,100.0 569.0,94.0" class="zok"/>
+<line x1="725.0" y1="97.0" x2="755.0" y2="97.0" class="zsul"/>
+<polygon points="755.0,97.0 749.0,100.0 749.0,94.0" class="zok"/>
+<line x1="867.0" y1="145.0" x2="867.0" y2="195.0" class="zsul2"/>
+<polygon points="867.0,195.0 864.0,189.0 870.0,189.0" class="zok"/>
+<line x1="755.0" y1="242.0" x2="720.0" y2="242.0" class="zsul2"/>
+<polygon points="720.0,242.0 726.0,239.0 726.0,245.0" class="zok"/>
+<line x1="500.0" y1="242.0" x2="465.0" y2="242.0" class="zsul2"/>
+<polygon points="465.0,242.0 471.0,239.0 471.0,245.0" class="zok"/>
+<polyline points="240.0,242.0 107.0,242.0 107.0,145.0" class="zlk"/>
+<polygon points="107.0,145.0 110.0,151.0 104.0,151.0" class="zok"/>
+<text x="150.0" y="262.0" class="zts" text-anchor="middle">deneyler arasında elle</text>
+<text x="150.0" y="276.0" class="zts" text-anchor="middle">şişeye geri dökülür</text>
+<text x="20.0" y="318.0" class="zts" text-anchor="start">Yağış debisi tahliye kapasitesini aşınca su yükselir; kart bunu yükselme hızından fark edip yolu kritik seviyeden önce kapatır. Bir şişe dolumu (≈ 0,44 L sabit akış) bir deneye yeter.</text>
+</svg>

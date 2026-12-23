@@ -1,0 +1,105 @@
+﻿No;Grup;Malzeme;Aranacak özellik;Alternatif (bulunamazsa);Adet;Yedek;Sipariş adedi;Ne işe yarar;Dikkat;Birim min (TL, tahmini);Birim max (TL, tahmini);Satır min;Satır max;Nereden;Tür;İlk listeye göre
+1;Denetleyici ve sensörler;ESP32 geliştirme kartı;ESP32-WROOM-32 DevKit V1, 30 pin, CP2102 veya CH340C;"ESP32-DevKitC / NodeMCU-32S (38 pin; genişletme kartı da 38 pin)";1;1;2;Ölçer, karar verir, bariyer/ışık/sireni sürer;WROVER olmasın. Genişletme kartı aynı pin sayısında olmalı.;300;550;600;1100;Elektronik;Zorunlu;
+2;Denetleyici ve sensörler;ESP32 genişletme kartı;30 pin ESP32 için, G-V-S üçlü pinli, vidalı klemensli;Breadboard + jumper (lehimsiz ama gevşeyebilir);1;0;1;Lehimsiz, sağlam bağlantı;;120;250;120;250;Elektronik;Zorunlu;
+3;Denetleyici ve sensörler;Ultrasonik sensör HC-SR04;5 V, 2–400 cm, 4 pin;"HC-SR04P (3–5,5 V; ECHO için seviye dönüştürücü gerekmez)";1;1;2;Köprü altından derinlik ölçümü;JSN-SR04T (su geçirmez) almayın: 20 cm'den yakını ölçemez.;50;100;100;200;Elektronik;Zorunlu;
+4;Denetleyici ve sensörler;Mini dikey şamandıra seviye anahtarı;PP, reed kontaklı, M8 dişli gövde, boy ≈ 45 mm, NO/NC;Standart M10 dikey şamandıra (≈ 52 mm) ya da iki paslanmaz vida ucu + 1 MΩ pull-up ile iletkenlik sondası;2;1;3;"15 ve 30 mm eşikleri; ultrasoniği denetler";Dikey tip alın. M10 gelirse raf deliğini 10,5 mm yapın (build_models.py).;60;140;180;420;Elektronik;Zorunlu;değişti
+5;Denetleyici ve sensörler;Yağmur sensörü FC-37 / YL-83;Plaka + LM393 modül, AO çıkışlı;FC-28 nem sensörü modülü (aynı LM393 kartı) ya da pertinaksta iç içe iki bakır tarak;1;0;1;Yağmur başlığının altında, yağışı algılar;;40;90;40;90;Elektronik;Zorunlu;değişti
+6;Denetleyici ve sensörler;"OLED ekran 0,96""";128×64 SSD1306, I2C, 4 pin;"0,91"" 128×32 SSD1306 I2C (yazı küçülür) ya da 1,3"" SH1106 (kütüphane değişir)";1;0;1;Köprüdeki mesaj levhası;"7 pinli SPI sürümünü almayın; pin sırasını okuyun.";130;250;130;250;Elektronik;Zorunlu;
+7;Denetleyici ve sensörler;Lojik seviye dönüştürücü;BSS138, 4 kanal, çift yönlü;Gerilim bölücü 1 kΩ + 2 kΩ (yalnız ECHO hattı);1;1;2;HC-SR04 ECHO sinyalini 3,3 V'a indirir;;30;70;60;140;Elektronik;Zorunlu;
+8;Denetleyici ve sensörler;Trafik ışığı LED modülü;5 mm R-Y-G, dirençli, 4 pin, 3,3–5 V;6 adet 5 mm LED (2 kırmızı, 2 sarı, 2 yeşil) + 6 × 220 Ω;2;0;2;Sol ve sağ giriş ışıkları;;25;60;50;120;Elektronik;Zorunlu;
+9;Denetleyici ve sensörler;Aktif buzzer 5 V;12 mm, kendi osilatörlü;"Hazır aktif buzzer modülü (3 pin, transistörlü; Q3, R5, D4 gerekmez)";1;0;1;Kritik seviyede siren;Pasif buzzer ses vermez.;10;30;10;30;Elektronik;Zorunlu;
+10;Denetleyici ve sensörler;NPN transistör 2N2222A;TO-92;BC337 / BC547 (bacak sırası farklı, datasheet'e bakın);1;2;3;Buzzer sürücüsü;;2;6;6;18;Elektronik;Zorunlu;değişti
+11;Denetleyici ve sensörler;Tact buton;12×12 mm, başlıklı;Herhangi bir 6×6 mm tact buton;2;0;2;Arıza senaryosu butonu (+1 yedek);;5;15;10;30;Elektronik;Zorunlu;
+12;Denetleyici ve sensörler;USB web kamerası;720p/1080p, UVC, mümkünse elle odak/pozlama, ≥ 1,5 m kablo;"Eski telefon + IP Webcam / DroidCam uygulaması (ücretsiz; adres ayarlar.json'a)";1;0;1;Cetvel üzerindeki su çizgisini okur;;500;1200;500;1200;Teknoloji mağazası;Zorunlu;
+13;Eyleyiciler ve sürücü kartı;Mikro servo MG90S;Metal dişli, 4,8–6 V;"SG90 (plastik dişli, daha ucuz; 80 mm kol için yeterli)";2;1;3;Bariyer kolları;;120;220;360;660;Elektronik;Zorunlu;
+14;Eyleyiciler ve sürücü kartı;Servo uzatma kablosu;3 damar, erkek-dişi, 50 cm;3 damarlı kablo + 2,54 mm erkek/dişi header;2;0;2;Servoları sürücü kartına ulaştırır;;25;60;50;120;Elektronik;Zorunlu;değişti
+15;Eyleyiciler ve sürücü kartı;Schottky diyot 1N5819;40 V, 1 A;1N5817 / SS14;1;2;3;D1: adaptörün 5 V'unu ESP32'ye verir;;2;6;6;18;Elektronik;Zorunlu;değişti
+16;Eyleyiciler ve sürücü kartı;Sinyal diyotu 1N4148;DO-35;1N4001;1;1;2;Buzzer ters diyotu;;1;3;2;6;Elektronik;Zorunlu;
+17;Eyleyiciler ve sürücü kartı;Direnç seti;"1/4 W; en az 10'ar 220 Ω, 1 kΩ, 10 kΩ";Yalnız gerekenler tek tek: 6 × 220 Ω, 2 × 1 kΩ, 2 × 2 kΩ, 2 × 10 kΩ;1;0;1;Buton pull-up, transistör bazı;;60;200;60;200;Elektronik;Zorunlu;
+18;Eyleyiciler ve sürücü kartı;Delikli pertinaks;7×9 cm, çift yüzlü, 2,54 mm;"Mini breadboard 170 delik (yalnız deneme için; sunumda gevşeyebilir)";1;1;2;Sürücü kartı (70 × 50 mm kullanılır);;25;60;50;120;Elektronik;Zorunlu;
+19;Eyleyiciler ve sürücü kartı;Pin header;Erkek ve dişi 40'lık şerit, 2,54 mm;Kesilmiş dişi-dişi jumper uçları lehimlenir;4;0;4;Servo ve sensör başlıkları;;10;25;40;100;Elektronik;Zorunlu;
+20;Güç (tek 5 V);Adaptör 5 V 3 A;5 V DC, 3 A (15 W), 5,5×2,1 mm fiş, CE işaretli;5 V 3 A USB-C adaptör + USB-C → klemens (5 V tetik) modülü;1;0;1;Sistemin tek güç kaynağı;Almadan önce etiketinde 5 V ve en az 3 A yazdığını görün.;120;250;120;250;Elektronik;Zorunlu;yeni
+21;Güç (tek 5 V);Dişi DC jak;5,5×2,1 mm, vidalı klemensli;Adaptör kablosu kesilip doğrudan klemense (kutup multimetreyle);1;1;2;Adaptör girişi;;15;40;30;80;Elektronik;Zorunlu;
+22;Güç (tek 5 V);Elektrolitik kondansatör 1000 µF;16 V veya 25 V;470–2200 µF, ≥ 10 V;1;1;2;Servo akım darbelerini yumuşatır;;5;15;10;30;Elektronik;Zorunlu;
+23;Güç (tek 5 V);Seramik kondansatör 100 nF;50 V;Atlanabilir (modüllerin üstünde var);5;0;5;Sensör dekuplajı;;1;3;5;15;Elektronik;Opsiyonel;
+24;Güç (tek 5 V);Hat üstü sigorta yuvası + sigorta;5×20 mm cam sigorta yuvası, 2,5 A sigorta (3 adet);Resetlenebilir PTC sigorta 2,5 A (lehimlenir);1;0;1;5 V hattında kısa devre koruması;;40;100;40;100;Elektronik;Zorunlu;değişti
+25;Güç (tek 5 V);Açma/kapama anahtarı;KCD1 rocker, 2 pin;Kablo üstü (inline) anahtar;1;0;1;Ana güç anahtarı;;15;40;15;40;Elektronik;Zorunlu;
+26;Güç (tek 5 V);Bağlantı klemensi;WAGO 221-413 ya da 2'li vidalı PCB klemens;Vidalı 2'li PCB klemens;4;0;4;Güç dağıtımı;;15;35;60;140;Elektronik;Zorunlu;değişti
+27;Kablo, bağlantı ve kutu;Breadboard 830;;400 delikli breadboard;1;0;1;Masa testleri;;60;120;60;120;Elektronik;Zorunlu;
+28;Kablo, bağlantı ve kutu;Jumper kablo seti;E-E, E-D, D-D 40'ar, 20 cm;Tek damarlı zil teli;1;0;1;Test ve bağlantılar;;80;150;80;150;Elektronik;Zorunlu;
+29;Kablo, bağlantı ve kutu;4 damarlı alarm kablosu;4 × 0,22 mm², metre;CAT5/CAT6 ağ kablosu (8 damar);6;0;6;Sensör, ışık ve OLED hatları;Uçlara ikiye kesilmiş dişi jumper lehimlenir.;8;20;48;120;Yapı market;Zorunlu;değişti
+30;Kablo, bağlantı ve kutu;Silikon kablo 22 AWG;"Kırmızı, siyah, sarı; 1'er m";Tek damarlı zil teli;1;0;1;Kart içi bağlantılar;;40;100;40;100;Elektronik;Zorunlu;
+31;Kablo, bağlantı ve kutu;Silikon kablo 18 AWG;Kırmızı ve siyah, 50'şer cm;20 AWG kablo;1;0;1;Adaptör → sürücü kartı güç hattı;;30;80;30;80;Elektronik;Zorunlu;değişti
+32;Kablo, bağlantı ve kutu;Daralan makaron seti;Karışık;İzole bant;1;0;1;Lehim yalıtımı;;60;120;60;120;Elektronik;Zorunlu;
+33;Kablo, bağlantı ve kutu;Proje kutusu;ABS, ≈ 130×110×50 mm ya da büyük, kapaklı;Kapaklı plastik gıda saklama kabı;1;0;1;ESP32 ve sürücü kartı;;80;200;80;200;Elektronik;Zorunlu;değişti
+34;Kablo, bağlantı ve kutu;Vida seti;M3 vida-somun ×10, 2 × M4×12 + somun, 4 × M2, servo vidaları;Sıcak silikonla sabitleme (sökülemez);1;0;1;Baskı parçaları, OLED, sensör tutucu;;80;200;80;200;Yapı market;Zorunlu;değişti
+35;Kablo, bağlantı ve kutu;L köşebent;Küçük, 20–30 mm, vidalı;Forex üçgen takviye + sıcak silikon;2;0;2;Kule dikmesi;;5;15;10;30;Yapı market;Zorunlu;yeni
+36;Kablo, bağlantı ve kutu;Kablo bağı;Küçük boy;İnce tel;1;0;1;Şişe, hortum ve kablo düzeni;;30;80;30;80;Yapı market;Zorunlu;
+37;Kablo, bağlantı ve kutu;Çift taraflı köpük bant;Montaj tipi;Sıcak silikon;1;0;1;Köprü, modüller, raf, kule tabanı;;40;100;40;100;Yapı market;Zorunlu;
+38;Kablo, bağlantı ve kutu;Kablo etiketi;Kâğıt bant + kalem;Renkli izole bant;1;0;1;Kablo numaraları;;20;50;20;50;Kırtasiye / hobi;Zorunlu;
+39;Kablo, bağlantı ve kutu;USB veri kablosu;Karta uygun, veri destekli, ≥ 1 m;Telefonun orijinal veri kablosu;1;0;1;Programlama + telemetri;Şarj kablosu kartı göstermez.;50;120;50;120;Elektronik;Zorunlu;
+40;Maket gövdesi, kaide ve kule;Şeffaf ayakkabı saklama kutusu;PP, ≈ 30–33 × 19–21 × 11–13 cm, düz tabanlı (kapak kullanılmaz);2 mm şeffaf PET/akrilik levhadan 5 parça kutu (akvaryum silikonuyla);1;0;1;Alt geçit kutusu;Ölçü farklıysa build_models.py'deki KUTU değerini değiştirin.;60;150;60;150;Yapı market;Zorunlu;değişti
+41;Maket gövdesi, kaide ve kule;Taşma tepsisi;≥ 60 × 40 cm, kenar ≥ 2 cm;Büyük fırın tepsisi ya da 5 mm Forex taban + 3 cm kenar şeritleri;1;0;1;Döküntü güvenliği;;100;250;100;250;Yapı market;Zorunlu;değişti
+42;Maket gövdesi, kaide ve kule;Forex levha 5 mm;PVC köpük, 50 × 35 cm;İki kat 3 mm Forex yapıştırılır ya da 10–18 mm MDF artığı;1;0;1;Kaide tablası, kule tabanı ve rafı, elektronik rafı;;80;160;80;160;Kırtasiye / hobi;Zorunlu;değişti
+43;Maket gövdesi, kaide ve kule;Forex levha 3 mm;PVC köpük, 50 × 35 cm;"Kalın mukavva + su geçirmez vernik (yalnız köprü için; yol yüzeyi Forex olmalı)";1;0;1;Yol, köprü, OLED levhası;;60;130;60;130;Kırtasiye / hobi;Zorunlu;
+44;Maket gövdesi, kaide ve kule;XPS strafor;2 cm: 40 × 30 cm · 3 cm: 30 × 20 cm;"Dolgu için Forex kutu (içi boş); ayak için 30 × 30 ahşap çıta";1;0;1;"Rampa, platform, kaldırım dolgusu; kaide ayakları";Suda yüzer: silikon + ağırlıkla kürletin.;60;150;60;150;Yapı market;Zorunlu;değişti
+45;Maket gövdesi, kaide ve kule;Ahşap çıta 20×20 mm;1 m;Laboratuvar statifi + bağlama kıskacı (kule ve kamera için, okul laboratuvarı);1;0;1;Kule dikmesi, kamera direği, raf ayakları;;30;70;30;70;Yapı market;Zorunlu;değişti
+46;Maket gövdesi, kaide ve kule;Akvaryum silikonu;Şeffaf, 50–80 ml tüp;Şeffaf sıhhi tesisat silikonu (küf önleyicisiz);1;0;1;Sızdırmazlık, şişe eki, dolgu yapıştırma;24 saat kürlenmeden su koymayın.;80;160;80;160;Akvaryum / pet shop;Zorunlu;değişti
+47;Maket gövdesi, kaide ve kule;Antrasit sprey boya + vernik;Antrasit + şeffaf su bazlı vernik;Mat siyah/antrasit yapışkan folyo;1;0;1;Yol yüzeyi;Yalnız Forex'e.;120;250;120;250;Yapı market;Zorunlu;
+48;Maket gövdesi, kaide ve kule;Su bazlı akrilik boya + fırça;Gri, yeşil;Guaj boya + vernik;1;0;1;XPS yüzeyleri, kule;;60;150;60;150;Kırtasiye / hobi;Zorunlu;
+49;Maket gövdesi, kaide ve kule;Japon yapıştırıcı + aktivatör;;Sıcak silikon;1;0;1;Forex ve baskı parçaları;XPS'te kullanmayın.;60;150;60;150;Kırtasiye / hobi;Zorunlu;
+50;Maket gövdesi, kaide ve kule;Suya dayanıklı derinlik cetveli;14 × 70 mm, 0–60 mm, laminasyonlu baskı (kılavuzdan);Şeffaf plastik cetvelden kesilmiş parça + 15/30 mm'ye renkli bant;2;0;2;İç yüz (kamera) + dış yüz (izleyici);;10;40;20;80;Kırtasiye / hobi;Zorunlu;değişti
+51;Maket gövdesi, kaide ve kule;Ahşap şiş çubuğu Ø 4–5 mm;Paket;Kalın pipet ya da 2 mm tel;1;0;1;Trafik ışığı direkleri;;10;30;10;30;Market;Zorunlu;değişti
+52;Maket gövdesi, kaide ve kule;Oyuncak araba 1:87 (H0);Boy ≈ 45–50 mm;1:64 küçük araba (60 mm şeride sığar) ya da LEGO;3;0;3;Ölçek, sunum;;40;120;120;360;Kırtasiye / hobi;Opsiyonel;değişti
+53;Maket gövdesi, kaide ve kule;USB LED şerit 5 V;Beyaz, 30 cm, USB fişli;USB'li küçük masa lambası;1;0;1;Kameraya sabit ışık;;50;120;50;120;Elektronik;Opsiyonel;değişti
+54;Su devresi (pompasız, 0,5 L);PET su şişesi 0,5 L;Düz gövdeli (Ø ≈ 65 mm), kapaklı;"0,75 L sporcu şişesi (deney süresi uzar; ölçüler aynı kalır)";1;1;2;Mariotte yağış şişesi;"Marketten su olarak alın; boş şişe kullanılır.";5;15;10;30;Market;Zorunlu;yeni
+55;Su devresi (pompasız, 0,5 L);Akvaryum hortum düz eki 4 mm;Plastik, iki ucu tırtıllı, dış çap ≈ 5,5–6 mm;"Mini tank geçiş rakoru 1/8"" (contalı, daha sağlam) ya da şırınga Luer ucu + silikon";3;2;5;Şişe çıkışı, kutu tabanındaki tahliye, hortum birleştirme;;5;20;25;100;Akvaryum / pet shop;Zorunlu;yeni
+56;Su devresi (pompasız, 0,5 L);Akvaryum hava ayar musluğu;4 mm hortuma uygun, plastik, döner kollu;"Serum seti rulo klempi (eczane; ince ayar) ya da damla sulama 4 mm mini vana";2;1;3;Yağış şiddeti ve tahliye kapasitesi ayarı;;10;40;30;120;Akvaryum / pet shop;Zorunlu;değişti
+57;Su devresi (pompasız, 0,5 L);Silikon akvaryum hortumu 4 × 6 mm;4 mm iç, 6 mm dış çap, şeffaf, 2 m;Şeffaf PVC 4 mm hortum ya da serum seti hortumu;1;0;1;Yağış ve tahliye hatları;Ek ve musluk uçlarıyla aynı çap olmalı.;20;60;20;60;Akvaryum / pet shop;Zorunlu;değişti
+58;Su devresi (pompasız, 0,5 L);Rijit hava borusu;4–5 mm plastik boru ya da sert pipet, 25 cm;Kalın meşrubat pipeti;1;0;1;Mariotte hava borusu;;5;20;5;20;Akvaryum / pet shop;Zorunlu;yeni
+59;Su devresi (pompasız, 0,5 L);Toplama kabı;≈ 1 L, alçak (≤ 7 cm), plastik saklama kabı;1,5 L PET şişenin kesilmiş alt kısmı;1;0;1;Tahliye suyunu toplar;Yüksekliği 7 cm'yi geçmesin.;20;60;20;60;Market;Zorunlu;yeni
+60;Su devresi (pompasız, 0,5 L);Mavi gıda boyası;Sıvı;Mavi mürekkep (birkaç damla);1;0;1;Kamerada su kontrastı;;20;60;20;60;Market;Zorunlu;
+61;3D baskı;Filament PETG;1,75 mm, ≈ 60 g yeter (parçalar ≈ 50 g);"PLA (suya kısa süre dayanır; vernikleyin) ya da baskı servisine STL gönderin";1;0;1;7 parça tipi, 11 baskı;Okul ya da maker atölyesinde bastırılabilir.;60;200;60;200;Okul atölyesi / baskı servisi;Zorunlu;değişti
+62;Araçlar (ekipte yoksa);Multimetre;Süreklilik sesli;Okul laboratuvarından ödünç;1;0;1;Gerilim ve kısa devre kontrolü;;400;900;400;900;Elektronik;Araç;
+63;Araçlar (ekipte yoksa);Havya seti;Ayarlı havya + lehim teli + pompa;Okul/maker atölyesi;1;0;1;Sürücü kartı;;400;900;400;900;Elektronik;Araç;
+64;Araçlar (ekipte yoksa);Sıcak silikon tabancası;Küçük boy + çubuk;Japon yapıştırıcı;1;0;1;Sabitleme;;150;300;150;300;Kırtasiye / hobi;Araç;
+65;Araçlar (ekipte yoksa);Kablo sıyırıcı + yan keski;;Maket bıçağı (dikkatli);1;0;1;Kablo hazırlama;;150;300;150;300;Elektronik;Araç;
+66;Araçlar (ekipte yoksa);Maket bıçağı + metal cetvel + kesme matı;;XPS için kızgın tel kesici;1;0;1;Forex ve XPS kesimi;;150;300;150;300;Kırtasiye / hobi;Araç;
+67;Araçlar (ekipte yoksa);Dijital kumpas;150 mm;Çelik cetvel;1;0;1;Parça ölçümü;;250;500;250;500;Elektronik;Araç;
+68;Araçlar (ekipte yoksa);Matkap + uç seti;3, 5, 5,5, 8, 10 mm uçlar;Elde ısıtılmış çivi (PET ve PP'de), el matkabı;1;0;1;Kutu, şişe, Forex ve kapak delikleri;Matkap ödünç alınabilir.;100;250;100;250;Yapı market;Araç;değişti
+69;Araçlar (ekipte yoksa);Tornavida seti;Düz + yıldız, küçük boy;Hassas tornavida seti;1;0;1;Vida, klemens;;80;200;80;200;Yapı market;Araç;yeni
+70;Araçlar (ekipte yoksa);Hobi testeresi;Küçük el testeresi;Yapı markette kestirmek;1;0;1;Çıta kesimi;Yapı markette kestirilirse gerekmez.;60;150;60;150;Yapı market;Araç;yeni
+71;Araçlar (ekipte yoksa);Su terazisi;Küçük (telefon uygulaması da olur);Telefonun su terazisi uygulaması;1;0;1;Kaide ve kutuyu düzlemek;;60;150;60;150;Yapı market;Araç;yeni
+72;Araçlar (ekipte yoksa);Dereceli kap 250 mL;Mutfak tipi + telefon kronometresi;Mutfak terazisi (1 g su = 1 mL) ya da 60 mL şırınga;1;0;1;Vana debisi kalibrasyonu;;30;80;30;80;Market;Araç;
+;;TOPLAM ZORUNLU;;;;;;;;;;4207;9562;;;
+;;TOPLAM OPSIYONEL;;;;;;;;;;175;495;;;
+;;TOPLAM ARAÇ;;;;;;;;;;1830;4030;;;
+
+;;"Fiyatlar Kasım 2026 için kaba tahmindir; mağazalardan doğrulanmadı."
+
+;;İLK (POMPALI) LİSTEDEN ÇIKANLAR: sipariş vermediyseniz almayın
+;;Diyafram pompa R385 (2 adet);Su yerçekimiyle akıyor
+;;Lojik seviye MOSFET IRLZ44N (3 adet);Pompa sürücüsü yok
+;;Buck dönüştürücü XL4015;"12 V yok; tek 5 V adaptör"
+;;Adaptör 12 V 5 A;Yerine 5 V 3 A adaptör
+;;Potansiyometre 10 kΩ;Yağış muslukla ayarlanıyor
+;;Rezervuar 5–10 L (yüksek kap);Yerine 1 L alçak toplama kabı
+;;12 V LED şerit;Yerine USB'li 5 V LED şerit (opsiyonel)
+;;Emiş süzgeci için tül;Yerine 3D baskı tahliye ızgarası
+;;Debi sensörü YF-S401 ve 6 mm hortum + redüksiyon;"En az 0,3 L/dk ölçer; kompakt maketteki yağış 0,03–0,22 L/dk"
+;;8 mm silikon hortum (5 m);Yerine 2 m 4 × 6 mm akvaryum hortumu
+
+;;ÖNCEKİ (BÜYÜK, POMPASIZ) TASLAKTAN KOMPAKT SÜRÜME DEĞİŞENLER;yerine
+;;Şeffaf saklama kutusu 58 × 39 × 21 cm;Şeffaf ayakkabı kutusu ≈ 30 × 19 × 12 cm
+;;PET şişe 5–6 L;PET şişe 0,5 L (+1 yedek)
+;;Tank geçiş rakoru (bulkhead) 8–10 mm;4 mm akvaryum hortum düz eki
+;;Mini küresel vana (8 mm);Akvaryum hava ayar musluğu (4 mm)
+;;Silikon hortum 8 mm, 3 m;Silikon akvaryum hortumu 4 × 6 mm, 2 m
+;;Debi sensörü YF-S401 + 6 mm hortum;Çıkarıldı (debi dereceli kap ve kronometreyle ölçülür)
+;;MDF 18 mm + kadron ayaklar (kaide 15 cm);5 mm Forex tabla + XPS ayaklar (kaide 10 cm)
+;;Ahşap çıta 30 × 30 (kule);Ahşap çıta 20 × 20, 1 m (kule, kamera, raf)
+;;Toplama haznesi 6–8 L;Toplama kabı ≈ 1 L
+;;Taşma tepsisi ≥ 95 × 60 cm;Taşma tepsisi ≥ 60 × 40 cm
+;;Akvaryum silikonu 2 × 280 ml + silikon tabancası;Akvaryum silikonu 1 × 50–80 ml tüp (tabanca gerekmez)
+;;Forex 5 mm × 2 levha 50 × 70;Forex 5 mm ve 3 mm, birer 50 × 35
+;;Oyuncak araba 1:64;Oyuncak araba 1:87 (H0)

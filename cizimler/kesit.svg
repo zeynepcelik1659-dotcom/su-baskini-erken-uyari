@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 930" role="img" aria-label="Kompakt maketin önden ölçülü görünüşü">
+<style>
+.zbg{fill:var(--z-bg,#ffffff)}
+.zt{fill:var(--z-ink,#1c2630);font-family:"IBM Plex Sans","Segoe UI",Arial,sans-serif;font-size:12.5px}
+.zts{fill:var(--z-muted,#55687a);font-family:"IBM Plex Sans","Segoe UI",Arial,sans-serif;font-size:11px}
+.ztb{font-weight:700}
+.ztm{font-family:"IBM Plex Mono",Consolas,monospace;font-size:11px;fill:var(--z-ink,#1c2630)}
+.zl{stroke:var(--z-ink,#1c2630);stroke-width:1.4;fill:none}
+.zlm{stroke:var(--z-muted,#8a99a8);stroke-width:1;fill:none}
+.zlk{stroke:var(--z-muted,#8a99a8);stroke-width:1;fill:none;stroke-dasharray:4 3}
+.zdim{stroke:var(--z-dim,#c2410c);stroke-width:1;fill:none}
+.zdt{fill:var(--z-dim,#c2410c);font-family:"IBM Plex Mono",Consolas,monospace;font-size:11px}
+.zkutu{fill:var(--z-kutu,#dbe9f3);fill-opacity:.55;stroke:var(--z-ink,#1c2630);stroke-width:1.2}
+.zxps{fill:var(--z-xps,#e9e1cf);stroke:var(--z-muted,#8a99a8);stroke-width:1}
+.zyol{fill:var(--z-yol,#4a5058);stroke:none}
+.zyol2{fill:var(--z-yol2,#8b939c);stroke:none}
+.zsu{fill:var(--z-su,#2f86d8);fill-opacity:.45}
+.zsul{stroke:var(--z-su,#2f86d8);stroke-width:2.4;fill:none}
+.zsul2{stroke:var(--z-su2,#12a6a0);stroke-width:2.4;fill:none}
+.zbeyaz{fill:var(--z-parca,#ffffff);stroke:var(--z-ink,#1c2630);stroke-width:1}
+.zsari{fill:var(--z-sari,#f0b429);stroke:var(--z-ink,#1c2630);stroke-width:1}
+.zkir{fill:var(--z-kir,#d9443a)}
+.zpcb{fill:var(--z-pcb,#1f6fb8);stroke:var(--z-ink,#1c2630);stroke-width:1}
+.zkop{fill:var(--z-kopru,#b9bcb8);stroke:var(--z-ink,#1c2630);stroke-width:1}
+.zkart{fill:var(--z-kart,#e4efe0);stroke:var(--z-ink,#1c2630);stroke-width:1.4}
+.zbox{fill:var(--z-box,#f4f7f9);stroke:var(--z-ink,#1c2630);stroke-width:1.2}
+.zbox2{fill:var(--z-box2,#eaf2fb);stroke:var(--z-ink,#1c2630);stroke-width:1.2}
+.zv12{stroke:var(--z-v12,#c92a2a);stroke-width:2.2;fill:none}
+.zv5{stroke:var(--z-v5,#e8590c);stroke-width:2.2;fill:none}
+.zgnd{stroke:var(--z-gnd,#1c2630);stroke-width:2.2;fill:none}
+.zsig{stroke:var(--z-sig,#1971c2);stroke-width:1.8;fill:none;stroke-dasharray:6 3}
+.zload{stroke:var(--z-load,#868e96);stroke-width:2.2;fill:none}
+.zpad{fill:var(--z-pad,#c8a24a);stroke:var(--z-ink,#1c2630);stroke-width:.6}
+.zdot{fill:var(--z-ink,#1c2630)}
+.zno{fill:var(--z-no,#0d67b3)}
+.znot{fill:#ffffff;font-family:"IBM Plex Sans","Segoe UI",Arial,sans-serif;font-size:10.5px;font-weight:700}
+.zok{fill:var(--z-ink,#1c2630)}
+</style>
+<rect class="zbg" x="0" y="0" width="1000" height="930"/>
+<text x="20.0" y="24.0" class="zt ztb" text-anchor="start">Önden görünüş (yol ekseni boyunca kesit) · kompakt maket · ölçüler mm · kesik çizgiler kesit düzleminin arkasında</text>
+<rect x="65.7" y="898.3" width="869.0" height="5.7" rx="0" class="zbox"/>
+<rect x="65.7" y="861.4" width="8.5" height="36.9" rx="0" class="zbox"/>
+<rect x="926.2" y="861.4" width="8.5" height="36.9" rx="0" class="zbox"/>
+<rect x="152.3" y="756.3" width="440.2" height="7.1" rx="0" class="zbox"/>
+<rect x="152.3" y="763.4" width="42.6" height="134.9" rx="0" class="zxps"/>
+<rect x="351.1" y="763.4" width="42.6" height="134.9" rx="0" class="zxps"/>
+<rect x="549.9" y="763.4" width="42.6" height="134.9" rx="0" class="zxps"/>
+<text x="202.0" y="847.2" class="zts" text-anchor="start">kaide: 5 mm Forex tabla + 6 × 30×30 XPS ayak</text>
+<rect x="251.7" y="692.4" width="241.4" height="61.1" rx="0" class="zlk"/>
+<polygon points="159.4,756.3 585.4,756.3 585.4,585.9 582.6,585.9 582.6,753.5 162.2,753.5 162.2,585.9 159.4,585.9" class="zkutu"/>
+<polygon points="162.2,753.5 251.7,753.5 251.7,696.7 162.2,696.7" class="zxps"/>
+<polygon points="251.7,753.5 336.9,753.5 251.7,696.7" class="zxps"/>
+<polygon points="493.1,753.5 582.6,753.5 582.6,696.7 493.1,696.7" class="zxps"/>
+<polygon points="407.9,753.5 493.1,753.5 493.1,696.7" class="zxps"/>
+<polygon points="162.2,696.7 251.7,696.7 251.7,692.4 162.2,692.4" class="zyol"/>
+<polygon points="251.7,692.4 336.9,749.2 336.9,753.5 251.7,696.7" class="zyol"/>
+<polygon points="336.9,753.5 407.9,753.5 407.9,749.2 336.9,749.2" class="zyol"/>
+<polygon points="493.1,692.4 407.9,749.2 407.9,753.5 493.1,696.7" class="zyol"/>
+<polygon points="493.1,696.7 582.6,696.7 582.6,692.4 493.1,692.4" class="zyol"/>
+<polygon points="273.0,706.6 471.8,706.6 407.9,749.2 336.9,749.2" class="zsu"/>
+<line x1="299.3" y1="727.9" x2="445.5" y2="727.9" class="zlk"/>
+<text x="296.4" y="731.9" class="zts" text-anchor="end">15 mm</text>
+<line x1="267.3" y1="706.6" x2="477.5" y2="706.6" class="zlk"/>
+<text x="264.5" y="710.6" class="zts" text-anchor="end">30 mm</text>
+<text x="20.0" y="42.0" class="zts" text-anchor="start">Su yalnız öndeki 100 mm genişliğindeki hendekte birikir: 15 mm ≈ 0,11 L · 30 mm ≈ 0,29 L · kutu 300 × 190 × 120</text>
+<rect x="362.5" y="664.0" width="19.9" height="85.2" rx="0" class="zbeyaz"/>
+<line x1="362.5" y1="749.2" x2="375.2" y2="749.2" class="zl"/>
+<line x1="362.5" y1="735.0" x2="375.2" y2="735.0" class="zl"/>
+<line x1="362.5" y1="720.8" x2="375.2" y2="720.8" class="zl"/>
+<line x1="362.5" y1="706.6" x2="375.2" y2="706.6" class="zl"/>
+<line x1="362.5" y1="692.4" x2="375.2" y2="692.4" class="zl"/>
+<line x1="362.5" y1="678.2" x2="375.2" y2="678.2" class="zl"/>
+<line x1="362.5" y1="664.0" x2="375.2" y2="664.0" class="zl"/>
+<rect x="340.4" y="746.4" width="35.5" height="2.8" rx="0" class="zbox"/>
+<rect x="353.9" y="749.2" width="8.5" height="36.9" rx="0" class="zbox"/>
+<polyline points="358.2,786.1 358.2,789.0 613.8,791.8 613.8,793.2" class="zsul2"/>
+<polyline points="613.8,801.8 616.6,798.9 656.4,796.1 659.2,825.9" class="zsul2"/>
+<polygon points="659.2,825.9 656.2,819.9 662.2,819.9" class="zok"/>
+<rect x="605.3" y="784.7" width="17.0" height="17.0" rx="0" class="zkir"/>
+<text x="613.8" y="779.0" class="zts" text-anchor="middle">tahliye musluğu</text>
+<rect x="628.0" y="798.9" width="198.8" height="99.4" rx="0" class="zbox2"/>
+<rect x="630.8" y="869.9" width="193.1" height="25.6" rx="0" class="zsu"/>
+<text x="727.4" y="847.2" class="zts" text-anchor="middle">toplama kabı ≈ 1 L (arkada)</text>
+<text x="366.7" y="773.4" class="zts" text-anchor="start">4 mm düz ek</text>
+<text x="335.5" y="742.1" class="zts" text-anchor="end">ızgara</text>
+<rect x="613.8" y="733.6" width="213.0" height="7.1" rx="0" class="zbox"/>
+<rect x="628.0" y="662.6" width="184.6" height="71.0" rx="0" class="zbox2"/>
+<text x="720.3" y="691.0" class="zts" text-anchor="middle">ESP32 + sürücü kartı</text>
+<rect x="619.5" y="740.7" width="17.0" height="157.6" rx="0" class="zlk"/>
+<rect x="804.1" y="740.7" width="17.0" height="157.6" rx="0" class="zlk"/>
+<rect x="318.4" y="574.6" width="107.9" height="11.4" rx="0" class="zkop"/>
+<rect x="318.4" y="557.5" width="5.7" height="17.0" rx="0" class="zkop"/>
+<rect x="420.7" y="557.5" width="5.7" height="17.0" rx="0" class="zkop"/>
+<text x="372.4" y="551.5" class="zts" text-anchor="middle">üst geçit köprüsü</text>
+<rect x="342.6" y="604.4" width="22.7" height="17.0" rx="0" class="zpcb"/>
+<rect x="379.5" y="604.4" width="22.7" height="17.0" rx="0" class="zpcb"/>
+<line x1="372.4" y1="621.4" x2="372.4" y2="749.2" class="zlk"/>
+<line x1="403.6" y1="621.4" x2="455.9" y2="621.4" class="zdim"/>
+<line x1="403.6" y1="749.2" x2="455.9" y2="749.2" class="zdim"/>
+<line x1="451.9" y1="621.4" x2="451.9" y2="749.2" class="zdim"/>
+<line x1="448.9" y1="624.4" x2="454.9" y2="618.4" class="zdim"/>
+<line x1="448.9" y1="752.2" x2="454.9" y2="746.2" class="zdim"/>
+<text x="446.9" y="685.3" class="zdt" text-anchor="middle" transform="rotate(-90 446.9 685.3)">H0 ≈ 90</text>
+<rect x="348.3" y="574.6" width="48.3" height="45.4" rx="0" class="zbox"/>
+<rect x="353.9" y="580.2" width="36.9" height="25.6" rx="0" class="zpcb"/>
+<text x="344.0" y="605.8" class="zts" text-anchor="end">OLED</text>
+<line x1="346.8" y1="585.9" x2="346.8" y2="696.7" class="zlk"/>
+<rect x="336.2" y="719.4" width="21.3" height="17.0" rx="0" class="zsari"/>
+<line x1="398.0" y1="585.9" x2="398.0" y2="675.4" class="zlk"/>
+<rect x="387.3" y="698.1" width="21.3" height="17.0" rx="0" class="zsari"/>
+<rect x="182.8" y="649.8" width="48.3" height="42.6" rx="0" class="zsari"/>
+<rect x="204.1" y="530.5" width="5.7" height="113.6" rx="0" class="zbeyaz"/>
+<rect x="224.0" y="557.5" width="17.0" height="56.8" rx="0" class="zlk"/>
+<rect x="513.7" y="649.8" width="48.3" height="42.6" rx="0" class="zsari"/>
+<rect x="535.0" y="530.5" width="5.7" height="113.6" rx="0" class="zbeyaz"/>
+<rect x="554.9" y="557.5" width="17.0" height="56.8" rx="0" class="zlk"/>
+<rect x="243.2" y="656.9" width="88.0" height="35.5" rx="0" class="zlk"/>
+<rect x="248.9" y="688.2" width="76.7" height="4.3" rx="0" class="zpcb"/>
+<text x="335.5" y="632.8" class="zts" text-anchor="start">yağmur başlığı + sensör (arkada)</text>
+<rect x="145.2" y="435.4" width="28.4" height="455.8" rx="0" class="zlk"/>
+<rect x="88.4" y="891.2" width="142.0" height="7.1" rx="0" class="zlk"/>
+<rect x="95.5" y="428.3" width="127.8" height="7.1" rx="0" class="zlk"/>
+<rect x="113.2" y="144.3" width="92.3" height="284.0" rx="0" class="zlk"/>
+<rect x="140.9" y="113.1" width="36.9" height="31.2" rx="0" class="zlk"/>
+<rect x="116.1" y="225.2" width="86.6" height="200.2" rx="0" class="zsu"/>
+<line x1="170.8" y1="69.0" x2="170.8" y2="395.6" class="zl"/>
+<polyline points="204.8,409.8 221.9,409.8 221.9,455.3" class="zsul"/>
+<rect x="213.4" y="455.3" width="17.0" height="28.4" rx="0" class="zkir"/>
+<polyline points="221.9,483.7 221.9,499.3 287.2,612.9 287.2,664.0" class="zsul"/>
+<polygon points="287.2,664.0 284.2,658.0 290.2,658.0" class="zok"/>
+<text x="216.2" y="165.6" class="zts" text-anchor="start">0,5 L Mariotte şişesi (arkada)</text>
+<text x="179.3" y="265.0" class="zts" text-anchor="start">hava borusu</text>
+<text x="238.9" y="466.6" class="zts" text-anchor="start">yağış musluğu</text>
+<line x1="112.5" y1="395.6" x2="89.6" y2="395.6" class="zdim"/>
+<line x1="112.5" y1="669.7" x2="89.6" y2="669.7" class="zdim"/>
+<line x1="85.6" y1="395.6" x2="85.6" y2="669.7" class="zdim"/>
+<line x1="82.6" y1="398.6" x2="88.6" y2="392.6" class="zdim"/>
+<line x1="82.6" y1="672.7" x2="88.6" y2="666.7" class="zdim"/>
+<text x="80.6" y="532.7" class="zdt" text-anchor="middle" transform="rotate(-90 80.6 532.7)">basınç yüksekliği ≈ 193</text>
+<line x1="162.2" y1="753.5" x2="162.2" y2="927.9" class="zdim"/>
+<line x1="251.7" y1="753.5" x2="251.7" y2="927.9" class="zdim"/>
+<line x1="162.2" y1="923.9" x2="251.7" y2="923.9" class="zdim"/>
+<line x1="159.2" y1="926.9" x2="165.2" y2="920.9" class="zdim"/>
+<line x1="248.7" y1="926.9" x2="254.7" y2="920.9" class="zdim"/>
+<text x="207.0" y="919.9" class="zdt" text-anchor="middle">63</text>
+<line x1="251.7" y1="753.5" x2="251.7" y2="927.9" class="zdim"/>
+<line x1="336.9" y1="753.5" x2="336.9" y2="927.9" class="zdim"/>
+<line x1="251.7" y1="923.9" x2="336.9" y2="923.9" class="zdim"/>
+<line x1="248.7" y1="926.9" x2="254.7" y2="920.9" class="zdim"/>
+<line x1="333.9" y1="926.9" x2="339.9" y2="920.9" class="zdim"/>
+<text x="294.3" y="919.9" class="zdt" text-anchor="middle">rampa 60</text>
+<line x1="336.9" y1="753.5" x2="336.9" y2="927.9" class="zdim"/>
+<line x1="407.9" y1="753.5" x2="407.9" y2="927.9" class="zdim"/>
+<line x1="336.9" y1="923.9" x2="407.9" y2="923.9" class="zdim"/>
+<line x1="333.9" y1="926.9" x2="339.9" y2="920.9" class="zdim"/>
+<line x1="404.9" y1="926.9" x2="410.9" y2="920.9" class="zdim"/>
+<text x="372.4" y="919.9" class="zdt" text-anchor="middle">50</text>
+<line x1="407.9" y1="753.5" x2="407.9" y2="927.9" class="zdim"/>
+<line x1="493.1" y1="753.5" x2="493.1" y2="927.9" class="zdim"/>
+<line x1="407.9" y1="923.9" x2="493.1" y2="923.9" class="zdim"/>
+<line x1="404.9" y1="926.9" x2="410.9" y2="920.9" class="zdim"/>
+<line x1="490.1" y1="926.9" x2="496.1" y2="920.9" class="zdim"/>
+<text x="450.5" y="919.9" class="zdt" text-anchor="middle">rampa 60</text>
+<line x1="493.1" y1="753.5" x2="493.1" y2="927.9" class="zdim"/>
+<line x1="582.6" y1="753.5" x2="582.6" y2="927.9" class="zdim"/>
+<line x1="493.1" y1="923.9" x2="582.6" y2="923.9" class="zdim"/>
+<line x1="490.1" y1="926.9" x2="496.1" y2="920.9" class="zdim"/>
+<line x1="579.6" y1="926.9" x2="585.6" y2="920.9" class="zdim"/>
+<text x="537.8" y="919.9" class="zdt" text-anchor="middle">63</text>
+<line x1="582.6" y1="692.4" x2="606.4" y2="692.4" class="zdim"/>
+<line x1="582.6" y1="749.2" x2="606.4" y2="749.2" class="zdim"/>
+<line x1="602.4" y1="692.4" x2="602.4" y2="749.2" class="zdim"/>
+<line x1="599.4" y1="695.4" x2="605.4" y2="689.4" class="zdim"/>
+<line x1="599.4" y1="752.2" x2="605.4" y2="746.2" class="zdim"/>
+<text x="597.4" y="720.8" class="zdt" text-anchor="middle" transform="rotate(-90 597.4 720.8)">40</text>
+<line x1="585.4" y1="585.9" x2="637.7" y2="585.9" class="zdim"/>
+<line x1="585.4" y1="756.3" x2="637.7" y2="756.3" class="zdim"/>
+<line x1="633.7" y1="585.9" x2="633.7" y2="756.3" class="zdim"/>
+<line x1="630.7" y1="588.9" x2="636.7" y2="582.9" class="zdim"/>
+<line x1="630.7" y1="759.3" x2="636.7" y2="753.3" class="zdim"/>
+<text x="628.7" y="671.1" class="zdt" text-anchor="middle" transform="rotate(-90 628.7 671.1)">120 kutu</text>
+<line x1="152.3" y1="756.3" x2="89.6" y2="756.3" class="zdim"/>
+<line x1="152.3" y1="898.3" x2="89.6" y2="898.3" class="zdim"/>
+<line x1="85.6" y1="756.3" x2="85.6" y2="898.3" class="zdim"/>
+<line x1="82.6" y1="759.3" x2="88.6" y2="753.3" class="zdim"/>
+<line x1="82.6" y1="901.3" x2="88.6" y2="895.3" class="zdim"/>
+<text x="80.6" y="827.3" class="zdt" text-anchor="middle" transform="rotate(-90 80.6 827.3)">kaide 100</text>
+</svg>

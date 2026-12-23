@@ -1,0 +1,660 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 690" role="img" aria-label="Sürücü kartı yerleşimi">
+<style>
+.zbg{fill:var(--z-bg,#ffffff)}
+.zt{fill:var(--z-ink,#1c2630);font-family:"IBM Plex Sans","Segoe UI",Arial,sans-serif;font-size:12.5px}
+.zts{fill:var(--z-muted,#55687a);font-family:"IBM Plex Sans","Segoe UI",Arial,sans-serif;font-size:11px}
+.ztb{font-weight:700}
+.ztm{font-family:"IBM Plex Mono",Consolas,monospace;font-size:11px;fill:var(--z-ink,#1c2630)}
+.zl{stroke:var(--z-ink,#1c2630);stroke-width:1.4;fill:none}
+.zlm{stroke:var(--z-muted,#8a99a8);stroke-width:1;fill:none}
+.zlk{stroke:var(--z-muted,#8a99a8);stroke-width:1;fill:none;stroke-dasharray:4 3}
+.zdim{stroke:var(--z-dim,#c2410c);stroke-width:1;fill:none}
+.zdt{fill:var(--z-dim,#c2410c);font-family:"IBM Plex Mono",Consolas,monospace;font-size:11px}
+.zkutu{fill:var(--z-kutu,#dbe9f3);fill-opacity:.55;stroke:var(--z-ink,#1c2630);stroke-width:1.2}
+.zxps{fill:var(--z-xps,#e9e1cf);stroke:var(--z-muted,#8a99a8);stroke-width:1}
+.zyol{fill:var(--z-yol,#4a5058);stroke:none}
+.zyol2{fill:var(--z-yol2,#8b939c);stroke:none}
+.zsu{fill:var(--z-su,#2f86d8);fill-opacity:.45}
+.zsul{stroke:var(--z-su,#2f86d8);stroke-width:2.4;fill:none}
+.zsul2{stroke:var(--z-su2,#12a6a0);stroke-width:2.4;fill:none}
+.zbeyaz{fill:var(--z-parca,#ffffff);stroke:var(--z-ink,#1c2630);stroke-width:1}
+.zsari{fill:var(--z-sari,#f0b429);stroke:var(--z-ink,#1c2630);stroke-width:1}
+.zkir{fill:var(--z-kir,#d9443a)}
+.zpcb{fill:var(--z-pcb,#1f6fb8);stroke:var(--z-ink,#1c2630);stroke-width:1}
+.zkop{fill:var(--z-kopru,#b9bcb8);stroke:var(--z-ink,#1c2630);stroke-width:1}
+.zkart{fill:var(--z-kart,#e4efe0);stroke:var(--z-ink,#1c2630);stroke-width:1.4}
+.zbox{fill:var(--z-box,#f4f7f9);stroke:var(--z-ink,#1c2630);stroke-width:1.2}
+.zbox2{fill:var(--z-box2,#eaf2fb);stroke:var(--z-ink,#1c2630);stroke-width:1.2}
+.zv12{stroke:var(--z-v12,#c92a2a);stroke-width:2.2;fill:none}
+.zv5{stroke:var(--z-v5,#e8590c);stroke-width:2.2;fill:none}
+.zgnd{stroke:var(--z-gnd,#1c2630);stroke-width:2.2;fill:none}
+.zsig{stroke:var(--z-sig,#1971c2);stroke-width:1.8;fill:none;stroke-dasharray:6 3}
+.zload{stroke:var(--z-load,#868e96);stroke-width:2.2;fill:none}
+.zpad{fill:var(--z-pad,#c8a24a);stroke:var(--z-ink,#1c2630);stroke-width:.6}
+.zdot{fill:var(--z-ink,#1c2630)}
+.zno{fill:var(--z-no,#0d67b3)}
+.znot{fill:#ffffff;font-family:"IBM Plex Sans","Segoe UI",Arial,sans-serif;font-size:10.5px;font-weight:700}
+.zok{fill:var(--z-ink,#1c2630)}
+</style>
+<rect class="zbg" x="0" y="0" width="1060" height="690"/>
+<text x="20.0" y="26.0" class="zt ztb" text-anchor="start">Sürücü kartı · 70 × 50 mm delikli pertinaks · üstten görünüş · yalnız 5 V (pompa sürücüsü yok)</text>
+<text x="20.0" y="44.0" class="zts" text-anchor="start">Düz çizgi: kartın altında lehim/tel izi. Kesik mavi: kartın üstünden giden izoleli tel. Nokta (●) olmayan kesişimler birbirine bağlı değildir.</text>
+<rect x="250.0" y="70.0" width="630.0" height="450.0" rx="6" class="zkart"/>
+<circle cx="272.9" cy="92.9" r="0.9" class="zlm"/>
+<circle cx="272.9" cy="115.7" r="0.9" class="zlm"/>
+<circle cx="272.9" cy="138.6" r="0.9" class="zlm"/>
+<circle cx="272.9" cy="161.4" r="0.9" class="zlm"/>
+<circle cx="272.9" cy="184.3" r="0.9" class="zlm"/>
+<circle cx="272.9" cy="207.2" r="0.9" class="zlm"/>
+<circle cx="272.9" cy="230.0" r="0.9" class="zlm"/>
+<circle cx="272.9" cy="252.9" r="0.9" class="zlm"/>
+<circle cx="272.9" cy="275.7" r="0.9" class="zlm"/>
+<circle cx="272.9" cy="298.6" r="0.9" class="zlm"/>
+<circle cx="272.9" cy="321.5" r="0.9" class="zlm"/>
+<circle cx="272.9" cy="344.3" r="0.9" class="zlm"/>
+<circle cx="272.9" cy="367.2" r="0.9" class="zlm"/>
+<circle cx="272.9" cy="390.0" r="0.9" class="zlm"/>
+<circle cx="272.9" cy="412.9" r="0.9" class="zlm"/>
+<circle cx="272.9" cy="435.8" r="0.9" class="zlm"/>
+<circle cx="272.9" cy="458.6" r="0.9" class="zlm"/>
+<circle cx="272.9" cy="481.5" r="0.9" class="zlm"/>
+<circle cx="272.9" cy="504.3" r="0.9" class="zlm"/>
+<circle cx="295.7" cy="92.9" r="0.9" class="zlm"/>
+<circle cx="295.7" cy="115.7" r="0.9" class="zlm"/>
+<circle cx="295.7" cy="138.6" r="0.9" class="zlm"/>
+<circle cx="295.7" cy="161.4" r="0.9" class="zlm"/>
+<circle cx="295.7" cy="184.3" r="0.9" class="zlm"/>
+<circle cx="295.7" cy="207.2" r="0.9" class="zlm"/>
+<circle cx="295.7" cy="230.0" r="0.9" class="zlm"/>
+<circle cx="295.7" cy="252.9" r="0.9" class="zlm"/>
+<circle cx="295.7" cy="275.7" r="0.9" class="zlm"/>
+<circle cx="295.7" cy="298.6" r="0.9" class="zlm"/>
+<circle cx="295.7" cy="321.5" r="0.9" class="zlm"/>
+<circle cx="295.7" cy="344.3" r="0.9" class="zlm"/>
+<circle cx="295.7" cy="367.2" r="0.9" class="zlm"/>
+<circle cx="295.7" cy="390.0" r="0.9" class="zlm"/>
+<circle cx="295.7" cy="412.9" r="0.9" class="zlm"/>
+<circle cx="295.7" cy="435.8" r="0.9" class="zlm"/>
+<circle cx="295.7" cy="458.6" r="0.9" class="zlm"/>
+<circle cx="295.7" cy="481.5" r="0.9" class="zlm"/>
+<circle cx="295.7" cy="504.3" r="0.9" class="zlm"/>
+<circle cx="318.6" cy="92.9" r="0.9" class="zlm"/>
+<circle cx="318.6" cy="115.7" r="0.9" class="zlm"/>
+<circle cx="318.6" cy="138.6" r="0.9" class="zlm"/>
+<circle cx="318.6" cy="161.4" r="0.9" class="zlm"/>
+<circle cx="318.6" cy="184.3" r="0.9" class="zlm"/>
+<circle cx="318.6" cy="207.2" r="0.9" class="zlm"/>
+<circle cx="318.6" cy="230.0" r="0.9" class="zlm"/>
+<circle cx="318.6" cy="252.9" r="0.9" class="zlm"/>
+<circle cx="318.6" cy="275.7" r="0.9" class="zlm"/>
+<circle cx="318.6" cy="298.6" r="0.9" class="zlm"/>
+<circle cx="318.6" cy="321.5" r="0.9" class="zlm"/>
+<circle cx="318.6" cy="344.3" r="0.9" class="zlm"/>
+<circle cx="318.6" cy="367.2" r="0.9" class="zlm"/>
+<circle cx="318.6" cy="390.0" r="0.9" class="zlm"/>
+<circle cx="318.6" cy="412.9" r="0.9" class="zlm"/>
+<circle cx="318.6" cy="435.8" r="0.9" class="zlm"/>
+<circle cx="318.6" cy="458.6" r="0.9" class="zlm"/>
+<circle cx="318.6" cy="481.5" r="0.9" class="zlm"/>
+<circle cx="318.6" cy="504.3" r="0.9" class="zlm"/>
+<circle cx="341.4" cy="92.9" r="0.9" class="zlm"/>
+<circle cx="341.4" cy="115.7" r="0.9" class="zlm"/>
+<circle cx="341.4" cy="138.6" r="0.9" class="zlm"/>
+<circle cx="341.4" cy="161.4" r="0.9" class="zlm"/>
+<circle cx="341.4" cy="184.3" r="0.9" class="zlm"/>
+<circle cx="341.4" cy="207.2" r="0.9" class="zlm"/>
+<circle cx="341.4" cy="230.0" r="0.9" class="zlm"/>
+<circle cx="341.4" cy="252.9" r="0.9" class="zlm"/>
+<circle cx="341.4" cy="275.7" r="0.9" class="zlm"/>
+<circle cx="341.4" cy="298.6" r="0.9" class="zlm"/>
+<circle cx="341.4" cy="321.5" r="0.9" class="zlm"/>
+<circle cx="341.4" cy="344.3" r="0.9" class="zlm"/>
+<circle cx="341.4" cy="367.2" r="0.9" class="zlm"/>
+<circle cx="341.4" cy="390.0" r="0.9" class="zlm"/>
+<circle cx="341.4" cy="412.9" r="0.9" class="zlm"/>
+<circle cx="341.4" cy="435.8" r="0.9" class="zlm"/>
+<circle cx="341.4" cy="458.6" r="0.9" class="zlm"/>
+<circle cx="341.4" cy="481.5" r="0.9" class="zlm"/>
+<circle cx="341.4" cy="504.3" r="0.9" class="zlm"/>
+<circle cx="364.3" cy="92.9" r="0.9" class="zlm"/>
+<circle cx="364.3" cy="115.7" r="0.9" class="zlm"/>
+<circle cx="364.3" cy="138.6" r="0.9" class="zlm"/>
+<circle cx="364.3" cy="161.4" r="0.9" class="zlm"/>
+<circle cx="364.3" cy="184.3" r="0.9" class="zlm"/>
+<circle cx="364.3" cy="207.2" r="0.9" class="zlm"/>
+<circle cx="364.3" cy="230.0" r="0.9" class="zlm"/>
+<circle cx="364.3" cy="252.9" r="0.9" class="zlm"/>
+<circle cx="364.3" cy="275.7" r="0.9" class="zlm"/>
+<circle cx="364.3" cy="298.6" r="0.9" class="zlm"/>
+<circle cx="364.3" cy="321.5" r="0.9" class="zlm"/>
+<circle cx="364.3" cy="344.3" r="0.9" class="zlm"/>
+<circle cx="364.3" cy="367.2" r="0.9" class="zlm"/>
+<circle cx="364.3" cy="390.0" r="0.9" class="zlm"/>
+<circle cx="364.3" cy="412.9" r="0.9" class="zlm"/>
+<circle cx="364.3" cy="435.8" r="0.9" class="zlm"/>
+<circle cx="364.3" cy="458.6" r="0.9" class="zlm"/>
+<circle cx="364.3" cy="481.5" r="0.9" class="zlm"/>
+<circle cx="364.3" cy="504.3" r="0.9" class="zlm"/>
+<circle cx="387.2" cy="92.9" r="0.9" class="zlm"/>
+<circle cx="387.2" cy="115.7" r="0.9" class="zlm"/>
+<circle cx="387.2" cy="138.6" r="0.9" class="zlm"/>
+<circle cx="387.2" cy="161.4" r="0.9" class="zlm"/>
+<circle cx="387.2" cy="184.3" r="0.9" class="zlm"/>
+<circle cx="387.2" cy="207.2" r="0.9" class="zlm"/>
+<circle cx="387.2" cy="230.0" r="0.9" class="zlm"/>
+<circle cx="387.2" cy="252.9" r="0.9" class="zlm"/>
+<circle cx="387.2" cy="275.7" r="0.9" class="zlm"/>
+<circle cx="387.2" cy="298.6" r="0.9" class="zlm"/>
+<circle cx="387.2" cy="321.5" r="0.9" class="zlm"/>
+<circle cx="387.2" cy="344.3" r="0.9" class="zlm"/>
+<circle cx="387.2" cy="367.2" r="0.9" class="zlm"/>
+<circle cx="387.2" cy="390.0" r="0.9" class="zlm"/>
+<circle cx="387.2" cy="412.9" r="0.9" class="zlm"/>
+<circle cx="387.2" cy="435.8" r="0.9" class="zlm"/>
+<circle cx="387.2" cy="458.6" r="0.9" class="zlm"/>
+<circle cx="387.2" cy="481.5" r="0.9" class="zlm"/>
+<circle cx="387.2" cy="504.3" r="0.9" class="zlm"/>
+<circle cx="410.0" cy="92.9" r="0.9" class="zlm"/>
+<circle cx="410.0" cy="115.7" r="0.9" class="zlm"/>
+<circle cx="410.0" cy="138.6" r="0.9" class="zlm"/>
+<circle cx="410.0" cy="161.4" r="0.9" class="zlm"/>
+<circle cx="410.0" cy="184.3" r="0.9" class="zlm"/>
+<circle cx="410.0" cy="207.2" r="0.9" class="zlm"/>
+<circle cx="410.0" cy="230.0" r="0.9" class="zlm"/>
+<circle cx="410.0" cy="252.9" r="0.9" class="zlm"/>
+<circle cx="410.0" cy="275.7" r="0.9" class="zlm"/>
+<circle cx="410.0" cy="298.6" r="0.9" class="zlm"/>
+<circle cx="410.0" cy="321.5" r="0.9" class="zlm"/>
+<circle cx="410.0" cy="344.3" r="0.9" class="zlm"/>
+<circle cx="410.0" cy="367.2" r="0.9" class="zlm"/>
+<circle cx="410.0" cy="390.0" r="0.9" class="zlm"/>
+<circle cx="410.0" cy="412.9" r="0.9" class="zlm"/>
+<circle cx="410.0" cy="435.8" r="0.9" class="zlm"/>
+<circle cx="410.0" cy="458.6" r="0.9" class="zlm"/>
+<circle cx="410.0" cy="481.5" r="0.9" class="zlm"/>
+<circle cx="410.0" cy="504.3" r="0.9" class="zlm"/>
+<circle cx="432.9" cy="92.9" r="0.9" class="zlm"/>
+<circle cx="432.9" cy="115.7" r="0.9" class="zlm"/>
+<circle cx="432.9" cy="138.6" r="0.9" class="zlm"/>
+<circle cx="432.9" cy="161.4" r="0.9" class="zlm"/>
+<circle cx="432.9" cy="184.3" r="0.9" class="zlm"/>
+<circle cx="432.9" cy="207.2" r="0.9" class="zlm"/>
+<circle cx="432.9" cy="230.0" r="0.9" class="zlm"/>
+<circle cx="432.9" cy="252.9" r="0.9" class="zlm"/>
+<circle cx="432.9" cy="275.7" r="0.9" class="zlm"/>
+<circle cx="432.9" cy="298.6" r="0.9" class="zlm"/>
+<circle cx="432.9" cy="321.5" r="0.9" class="zlm"/>
+<circle cx="432.9" cy="344.3" r="0.9" class="zlm"/>
+<circle cx="432.9" cy="367.2" r="0.9" class="zlm"/>
+<circle cx="432.9" cy="390.0" r="0.9" class="zlm"/>
+<circle cx="432.9" cy="412.9" r="0.9" class="zlm"/>
+<circle cx="432.9" cy="435.8" r="0.9" class="zlm"/>
+<circle cx="432.9" cy="458.6" r="0.9" class="zlm"/>
+<circle cx="432.9" cy="481.5" r="0.9" class="zlm"/>
+<circle cx="432.9" cy="504.3" r="0.9" class="zlm"/>
+<circle cx="455.7" cy="92.9" r="0.9" class="zlm"/>
+<circle cx="455.7" cy="115.7" r="0.9" class="zlm"/>
+<circle cx="455.7" cy="138.6" r="0.9" class="zlm"/>
+<circle cx="455.7" cy="161.4" r="0.9" class="zlm"/>
+<circle cx="455.7" cy="184.3" r="0.9" class="zlm"/>
+<circle cx="455.7" cy="207.2" r="0.9" class="zlm"/>
+<circle cx="455.7" cy="230.0" r="0.9" class="zlm"/>
+<circle cx="455.7" cy="252.9" r="0.9" class="zlm"/>
+<circle cx="455.7" cy="275.7" r="0.9" class="zlm"/>
+<circle cx="455.7" cy="298.6" r="0.9" class="zlm"/>
+<circle cx="455.7" cy="321.5" r="0.9" class="zlm"/>
+<circle cx="455.7" cy="344.3" r="0.9" class="zlm"/>
+<circle cx="455.7" cy="367.2" r="0.9" class="zlm"/>
+<circle cx="455.7" cy="390.0" r="0.9" class="zlm"/>
+<circle cx="455.7" cy="412.9" r="0.9" class="zlm"/>
+<circle cx="455.7" cy="435.8" r="0.9" class="zlm"/>
+<circle cx="455.7" cy="458.6" r="0.9" class="zlm"/>
+<circle cx="455.7" cy="481.5" r="0.9" class="zlm"/>
+<circle cx="455.7" cy="504.3" r="0.9" class="zlm"/>
+<circle cx="478.6" cy="92.9" r="0.9" class="zlm"/>
+<circle cx="478.6" cy="115.7" r="0.9" class="zlm"/>
+<circle cx="478.6" cy="138.6" r="0.9" class="zlm"/>
+<circle cx="478.6" cy="161.4" r="0.9" class="zlm"/>
+<circle cx="478.6" cy="184.3" r="0.9" class="zlm"/>
+<circle cx="478.6" cy="207.2" r="0.9" class="zlm"/>
+<circle cx="478.6" cy="230.0" r="0.9" class="zlm"/>
+<circle cx="478.6" cy="252.9" r="0.9" class="zlm"/>
+<circle cx="478.6" cy="275.7" r="0.9" class="zlm"/>
+<circle cx="478.6" cy="298.6" r="0.9" class="zlm"/>
+<circle cx="478.6" cy="321.5" r="0.9" class="zlm"/>
+<circle cx="478.6" cy="344.3" r="0.9" class="zlm"/>
+<circle cx="478.6" cy="367.2" r="0.9" class="zlm"/>
+<circle cx="478.6" cy="390.0" r="0.9" class="zlm"/>
+<circle cx="478.6" cy="412.9" r="0.9" class="zlm"/>
+<circle cx="478.6" cy="435.8" r="0.9" class="zlm"/>
+<circle cx="478.6" cy="458.6" r="0.9" class="zlm"/>
+<circle cx="478.6" cy="481.5" r="0.9" class="zlm"/>
+<circle cx="478.6" cy="504.3" r="0.9" class="zlm"/>
+<circle cx="501.5" cy="92.9" r="0.9" class="zlm"/>
+<circle cx="501.5" cy="115.7" r="0.9" class="zlm"/>
+<circle cx="501.5" cy="138.6" r="0.9" class="zlm"/>
+<circle cx="501.5" cy="161.4" r="0.9" class="zlm"/>
+<circle cx="501.5" cy="184.3" r="0.9" class="zlm"/>
+<circle cx="501.5" cy="207.2" r="0.9" class="zlm"/>
+<circle cx="501.5" cy="230.0" r="0.9" class="zlm"/>
+<circle cx="501.5" cy="252.9" r="0.9" class="zlm"/>
+<circle cx="501.5" cy="275.7" r="0.9" class="zlm"/>
+<circle cx="501.5" cy="298.6" r="0.9" class="zlm"/>
+<circle cx="501.5" cy="321.5" r="0.9" class="zlm"/>
+<circle cx="501.5" cy="344.3" r="0.9" class="zlm"/>
+<circle cx="501.5" cy="367.2" r="0.9" class="zlm"/>
+<circle cx="501.5" cy="390.0" r="0.9" class="zlm"/>
+<circle cx="501.5" cy="412.9" r="0.9" class="zlm"/>
+<circle cx="501.5" cy="435.8" r="0.9" class="zlm"/>
+<circle cx="501.5" cy="458.6" r="0.9" class="zlm"/>
+<circle cx="501.5" cy="481.5" r="0.9" class="zlm"/>
+<circle cx="501.5" cy="504.3" r="0.9" class="zlm"/>
+<circle cx="524.3" cy="92.9" r="0.9" class="zlm"/>
+<circle cx="524.3" cy="115.7" r="0.9" class="zlm"/>
+<circle cx="524.3" cy="138.6" r="0.9" class="zlm"/>
+<circle cx="524.3" cy="161.4" r="0.9" class="zlm"/>
+<circle cx="524.3" cy="184.3" r="0.9" class="zlm"/>
+<circle cx="524.3" cy="207.2" r="0.9" class="zlm"/>
+<circle cx="524.3" cy="230.0" r="0.9" class="zlm"/>
+<circle cx="524.3" cy="252.9" r="0.9" class="zlm"/>
+<circle cx="524.3" cy="275.7" r="0.9" class="zlm"/>
+<circle cx="524.3" cy="298.6" r="0.9" class="zlm"/>
+<circle cx="524.3" cy="321.5" r="0.9" class="zlm"/>
+<circle cx="524.3" cy="344.3" r="0.9" class="zlm"/>
+<circle cx="524.3" cy="367.2" r="0.9" class="zlm"/>
+<circle cx="524.3" cy="390.0" r="0.9" class="zlm"/>
+<circle cx="524.3" cy="412.9" r="0.9" class="zlm"/>
+<circle cx="524.3" cy="435.8" r="0.9" class="zlm"/>
+<circle cx="524.3" cy="458.6" r="0.9" class="zlm"/>
+<circle cx="524.3" cy="481.5" r="0.9" class="zlm"/>
+<circle cx="524.3" cy="504.3" r="0.9" class="zlm"/>
+<circle cx="547.2" cy="92.9" r="0.9" class="zlm"/>
+<circle cx="547.2" cy="115.7" r="0.9" class="zlm"/>
+<circle cx="547.2" cy="138.6" r="0.9" class="zlm"/>
+<circle cx="547.2" cy="161.4" r="0.9" class="zlm"/>
+<circle cx="547.2" cy="184.3" r="0.9" class="zlm"/>
+<circle cx="547.2" cy="207.2" r="0.9" class="zlm"/>
+<circle cx="547.2" cy="230.0" r="0.9" class="zlm"/>
+<circle cx="547.2" cy="252.9" r="0.9" class="zlm"/>
+<circle cx="547.2" cy="275.7" r="0.9" class="zlm"/>
+<circle cx="547.2" cy="298.6" r="0.9" class="zlm"/>
+<circle cx="547.2" cy="321.5" r="0.9" class="zlm"/>
+<circle cx="547.2" cy="344.3" r="0.9" class="zlm"/>
+<circle cx="547.2" cy="367.2" r="0.9" class="zlm"/>
+<circle cx="547.2" cy="390.0" r="0.9" class="zlm"/>
+<circle cx="547.2" cy="412.9" r="0.9" class="zlm"/>
+<circle cx="547.2" cy="435.8" r="0.9" class="zlm"/>
+<circle cx="547.2" cy="458.6" r="0.9" class="zlm"/>
+<circle cx="547.2" cy="481.5" r="0.9" class="zlm"/>
+<circle cx="547.2" cy="504.3" r="0.9" class="zlm"/>
+<circle cx="570.0" cy="92.9" r="0.9" class="zlm"/>
+<circle cx="570.0" cy="115.7" r="0.9" class="zlm"/>
+<circle cx="570.0" cy="138.6" r="0.9" class="zlm"/>
+<circle cx="570.0" cy="161.4" r="0.9" class="zlm"/>
+<circle cx="570.0" cy="184.3" r="0.9" class="zlm"/>
+<circle cx="570.0" cy="207.2" r="0.9" class="zlm"/>
+<circle cx="570.0" cy="230.0" r="0.9" class="zlm"/>
+<circle cx="570.0" cy="252.9" r="0.9" class="zlm"/>
+<circle cx="570.0" cy="275.7" r="0.9" class="zlm"/>
+<circle cx="570.0" cy="298.6" r="0.9" class="zlm"/>
+<circle cx="570.0" cy="321.5" r="0.9" class="zlm"/>
+<circle cx="570.0" cy="344.3" r="0.9" class="zlm"/>
+<circle cx="570.0" cy="367.2" r="0.9" class="zlm"/>
+<circle cx="570.0" cy="390.0" r="0.9" class="zlm"/>
+<circle cx="570.0" cy="412.9" r="0.9" class="zlm"/>
+<circle cx="570.0" cy="435.8" r="0.9" class="zlm"/>
+<circle cx="570.0" cy="458.6" r="0.9" class="zlm"/>
+<circle cx="570.0" cy="481.5" r="0.9" class="zlm"/>
+<circle cx="570.0" cy="504.3" r="0.9" class="zlm"/>
+<circle cx="592.9" cy="92.9" r="0.9" class="zlm"/>
+<circle cx="592.9" cy="115.7" r="0.9" class="zlm"/>
+<circle cx="592.9" cy="138.6" r="0.9" class="zlm"/>
+<circle cx="592.9" cy="161.4" r="0.9" class="zlm"/>
+<circle cx="592.9" cy="184.3" r="0.9" class="zlm"/>
+<circle cx="592.9" cy="207.2" r="0.9" class="zlm"/>
+<circle cx="592.9" cy="230.0" r="0.9" class="zlm"/>
+<circle cx="592.9" cy="252.9" r="0.9" class="zlm"/>
+<circle cx="592.9" cy="275.7" r="0.9" class="zlm"/>
+<circle cx="592.9" cy="298.6" r="0.9" class="zlm"/>
+<circle cx="592.9" cy="321.5" r="0.9" class="zlm"/>
+<circle cx="592.9" cy="344.3" r="0.9" class="zlm"/>
+<circle cx="592.9" cy="367.2" r="0.9" class="zlm"/>
+<circle cx="592.9" cy="390.0" r="0.9" class="zlm"/>
+<circle cx="592.9" cy="412.9" r="0.9" class="zlm"/>
+<circle cx="592.9" cy="435.8" r="0.9" class="zlm"/>
+<circle cx="592.9" cy="458.6" r="0.9" class="zlm"/>
+<circle cx="592.9" cy="481.5" r="0.9" class="zlm"/>
+<circle cx="592.9" cy="504.3" r="0.9" class="zlm"/>
+<circle cx="615.8" cy="92.9" r="0.9" class="zlm"/>
+<circle cx="615.8" cy="115.7" r="0.9" class="zlm"/>
+<circle cx="615.8" cy="138.6" r="0.9" class="zlm"/>
+<circle cx="615.8" cy="161.4" r="0.9" class="zlm"/>
+<circle cx="615.8" cy="184.3" r="0.9" class="zlm"/>
+<circle cx="615.8" cy="207.2" r="0.9" class="zlm"/>
+<circle cx="615.8" cy="230.0" r="0.9" class="zlm"/>
+<circle cx="615.8" cy="252.9" r="0.9" class="zlm"/>
+<circle cx="615.8" cy="275.7" r="0.9" class="zlm"/>
+<circle cx="615.8" cy="298.6" r="0.9" class="zlm"/>
+<circle cx="615.8" cy="321.5" r="0.9" class="zlm"/>
+<circle cx="615.8" cy="344.3" r="0.9" class="zlm"/>
+<circle cx="615.8" cy="367.2" r="0.9" class="zlm"/>
+<circle cx="615.8" cy="390.0" r="0.9" class="zlm"/>
+<circle cx="615.8" cy="412.9" r="0.9" class="zlm"/>
+<circle cx="615.8" cy="435.8" r="0.9" class="zlm"/>
+<circle cx="615.8" cy="458.6" r="0.9" class="zlm"/>
+<circle cx="615.8" cy="481.5" r="0.9" class="zlm"/>
+<circle cx="615.8" cy="504.3" r="0.9" class="zlm"/>
+<circle cx="638.6" cy="92.9" r="0.9" class="zlm"/>
+<circle cx="638.6" cy="115.7" r="0.9" class="zlm"/>
+<circle cx="638.6" cy="138.6" r="0.9" class="zlm"/>
+<circle cx="638.6" cy="161.4" r="0.9" class="zlm"/>
+<circle cx="638.6" cy="184.3" r="0.9" class="zlm"/>
+<circle cx="638.6" cy="207.2" r="0.9" class="zlm"/>
+<circle cx="638.6" cy="230.0" r="0.9" class="zlm"/>
+<circle cx="638.6" cy="252.9" r="0.9" class="zlm"/>
+<circle cx="638.6" cy="275.7" r="0.9" class="zlm"/>
+<circle cx="638.6" cy="298.6" r="0.9" class="zlm"/>
+<circle cx="638.6" cy="321.5" r="0.9" class="zlm"/>
+<circle cx="638.6" cy="344.3" r="0.9" class="zlm"/>
+<circle cx="638.6" cy="367.2" r="0.9" class="zlm"/>
+<circle cx="638.6" cy="390.0" r="0.9" class="zlm"/>
+<circle cx="638.6" cy="412.9" r="0.9" class="zlm"/>
+<circle cx="638.6" cy="435.8" r="0.9" class="zlm"/>
+<circle cx="638.6" cy="458.6" r="0.9" class="zlm"/>
+<circle cx="638.6" cy="481.5" r="0.9" class="zlm"/>
+<circle cx="638.6" cy="504.3" r="0.9" class="zlm"/>
+<circle cx="661.5" cy="92.9" r="0.9" class="zlm"/>
+<circle cx="661.5" cy="115.7" r="0.9" class="zlm"/>
+<circle cx="661.5" cy="138.6" r="0.9" class="zlm"/>
+<circle cx="661.5" cy="161.4" r="0.9" class="zlm"/>
+<circle cx="661.5" cy="184.3" r="0.9" class="zlm"/>
+<circle cx="661.5" cy="207.2" r="0.9" class="zlm"/>
+<circle cx="661.5" cy="230.0" r="0.9" class="zlm"/>
+<circle cx="661.5" cy="252.9" r="0.9" class="zlm"/>
+<circle cx="661.5" cy="275.7" r="0.9" class="zlm"/>
+<circle cx="661.5" cy="298.6" r="0.9" class="zlm"/>
+<circle cx="661.5" cy="321.5" r="0.9" class="zlm"/>
+<circle cx="661.5" cy="344.3" r="0.9" class="zlm"/>
+<circle cx="661.5" cy="367.2" r="0.9" class="zlm"/>
+<circle cx="661.5" cy="390.0" r="0.9" class="zlm"/>
+<circle cx="661.5" cy="412.9" r="0.9" class="zlm"/>
+<circle cx="661.5" cy="435.8" r="0.9" class="zlm"/>
+<circle cx="661.5" cy="458.6" r="0.9" class="zlm"/>
+<circle cx="661.5" cy="481.5" r="0.9" class="zlm"/>
+<circle cx="661.5" cy="504.3" r="0.9" class="zlm"/>
+<circle cx="684.3" cy="92.9" r="0.9" class="zlm"/>
+<circle cx="684.3" cy="115.7" r="0.9" class="zlm"/>
+<circle cx="684.3" cy="138.6" r="0.9" class="zlm"/>
+<circle cx="684.3" cy="161.4" r="0.9" class="zlm"/>
+<circle cx="684.3" cy="184.3" r="0.9" class="zlm"/>
+<circle cx="684.3" cy="207.2" r="0.9" class="zlm"/>
+<circle cx="684.3" cy="230.0" r="0.9" class="zlm"/>
+<circle cx="684.3" cy="252.9" r="0.9" class="zlm"/>
+<circle cx="684.3" cy="275.7" r="0.9" class="zlm"/>
+<circle cx="684.3" cy="298.6" r="0.9" class="zlm"/>
+<circle cx="684.3" cy="321.5" r="0.9" class="zlm"/>
+<circle cx="684.3" cy="344.3" r="0.9" class="zlm"/>
+<circle cx="684.3" cy="367.2" r="0.9" class="zlm"/>
+<circle cx="684.3" cy="390.0" r="0.9" class="zlm"/>
+<circle cx="684.3" cy="412.9" r="0.9" class="zlm"/>
+<circle cx="684.3" cy="435.8" r="0.9" class="zlm"/>
+<circle cx="684.3" cy="458.6" r="0.9" class="zlm"/>
+<circle cx="684.3" cy="481.5" r="0.9" class="zlm"/>
+<circle cx="684.3" cy="504.3" r="0.9" class="zlm"/>
+<circle cx="707.2" cy="92.9" r="0.9" class="zlm"/>
+<circle cx="707.2" cy="115.7" r="0.9" class="zlm"/>
+<circle cx="707.2" cy="138.6" r="0.9" class="zlm"/>
+<circle cx="707.2" cy="161.4" r="0.9" class="zlm"/>
+<circle cx="707.2" cy="184.3" r="0.9" class="zlm"/>
+<circle cx="707.2" cy="207.2" r="0.9" class="zlm"/>
+<circle cx="707.2" cy="230.0" r="0.9" class="zlm"/>
+<circle cx="707.2" cy="252.9" r="0.9" class="zlm"/>
+<circle cx="707.2" cy="275.7" r="0.9" class="zlm"/>
+<circle cx="707.2" cy="298.6" r="0.9" class="zlm"/>
+<circle cx="707.2" cy="321.5" r="0.9" class="zlm"/>
+<circle cx="707.2" cy="344.3" r="0.9" class="zlm"/>
+<circle cx="707.2" cy="367.2" r="0.9" class="zlm"/>
+<circle cx="707.2" cy="390.0" r="0.9" class="zlm"/>
+<circle cx="707.2" cy="412.9" r="0.9" class="zlm"/>
+<circle cx="707.2" cy="435.8" r="0.9" class="zlm"/>
+<circle cx="707.2" cy="458.6" r="0.9" class="zlm"/>
+<circle cx="707.2" cy="481.5" r="0.9" class="zlm"/>
+<circle cx="707.2" cy="504.3" r="0.9" class="zlm"/>
+<circle cx="730.1" cy="92.9" r="0.9" class="zlm"/>
+<circle cx="730.1" cy="115.7" r="0.9" class="zlm"/>
+<circle cx="730.1" cy="138.6" r="0.9" class="zlm"/>
+<circle cx="730.1" cy="161.4" r="0.9" class="zlm"/>
+<circle cx="730.1" cy="184.3" r="0.9" class="zlm"/>
+<circle cx="730.1" cy="207.2" r="0.9" class="zlm"/>
+<circle cx="730.1" cy="230.0" r="0.9" class="zlm"/>
+<circle cx="730.1" cy="252.9" r="0.9" class="zlm"/>
+<circle cx="730.1" cy="275.7" r="0.9" class="zlm"/>
+<circle cx="730.1" cy="298.6" r="0.9" class="zlm"/>
+<circle cx="730.1" cy="321.5" r="0.9" class="zlm"/>
+<circle cx="730.1" cy="344.3" r="0.9" class="zlm"/>
+<circle cx="730.1" cy="367.2" r="0.9" class="zlm"/>
+<circle cx="730.1" cy="390.0" r="0.9" class="zlm"/>
+<circle cx="730.1" cy="412.9" r="0.9" class="zlm"/>
+<circle cx="730.1" cy="435.8" r="0.9" class="zlm"/>
+<circle cx="730.1" cy="458.6" r="0.9" class="zlm"/>
+<circle cx="730.1" cy="481.5" r="0.9" class="zlm"/>
+<circle cx="730.1" cy="504.3" r="0.9" class="zlm"/>
+<circle cx="752.9" cy="92.9" r="0.9" class="zlm"/>
+<circle cx="752.9" cy="115.7" r="0.9" class="zlm"/>
+<circle cx="752.9" cy="138.6" r="0.9" class="zlm"/>
+<circle cx="752.9" cy="161.4" r="0.9" class="zlm"/>
+<circle cx="752.9" cy="184.3" r="0.9" class="zlm"/>
+<circle cx="752.9" cy="207.2" r="0.9" class="zlm"/>
+<circle cx="752.9" cy="230.0" r="0.9" class="zlm"/>
+<circle cx="752.9" cy="252.9" r="0.9" class="zlm"/>
+<circle cx="752.9" cy="275.7" r="0.9" class="zlm"/>
+<circle cx="752.9" cy="298.6" r="0.9" class="zlm"/>
+<circle cx="752.9" cy="321.5" r="0.9" class="zlm"/>
+<circle cx="752.9" cy="344.3" r="0.9" class="zlm"/>
+<circle cx="752.9" cy="367.2" r="0.9" class="zlm"/>
+<circle cx="752.9" cy="390.0" r="0.9" class="zlm"/>
+<circle cx="752.9" cy="412.9" r="0.9" class="zlm"/>
+<circle cx="752.9" cy="435.8" r="0.9" class="zlm"/>
+<circle cx="752.9" cy="458.6" r="0.9" class="zlm"/>
+<circle cx="752.9" cy="481.5" r="0.9" class="zlm"/>
+<circle cx="752.9" cy="504.3" r="0.9" class="zlm"/>
+<circle cx="775.8" cy="92.9" r="0.9" class="zlm"/>
+<circle cx="775.8" cy="115.7" r="0.9" class="zlm"/>
+<circle cx="775.8" cy="138.6" r="0.9" class="zlm"/>
+<circle cx="775.8" cy="161.4" r="0.9" class="zlm"/>
+<circle cx="775.8" cy="184.3" r="0.9" class="zlm"/>
+<circle cx="775.8" cy="207.2" r="0.9" class="zlm"/>
+<circle cx="775.8" cy="230.0" r="0.9" class="zlm"/>
+<circle cx="775.8" cy="252.9" r="0.9" class="zlm"/>
+<circle cx="775.8" cy="275.7" r="0.9" class="zlm"/>
+<circle cx="775.8" cy="298.6" r="0.9" class="zlm"/>
+<circle cx="775.8" cy="321.5" r="0.9" class="zlm"/>
+<circle cx="775.8" cy="344.3" r="0.9" class="zlm"/>
+<circle cx="775.8" cy="367.2" r="0.9" class="zlm"/>
+<circle cx="775.8" cy="390.0" r="0.9" class="zlm"/>
+<circle cx="775.8" cy="412.9" r="0.9" class="zlm"/>
+<circle cx="775.8" cy="435.8" r="0.9" class="zlm"/>
+<circle cx="775.8" cy="458.6" r="0.9" class="zlm"/>
+<circle cx="775.8" cy="481.5" r="0.9" class="zlm"/>
+<circle cx="775.8" cy="504.3" r="0.9" class="zlm"/>
+<circle cx="798.6" cy="92.9" r="0.9" class="zlm"/>
+<circle cx="798.6" cy="115.7" r="0.9" class="zlm"/>
+<circle cx="798.6" cy="138.6" r="0.9" class="zlm"/>
+<circle cx="798.6" cy="161.4" r="0.9" class="zlm"/>
+<circle cx="798.6" cy="184.3" r="0.9" class="zlm"/>
+<circle cx="798.6" cy="207.2" r="0.9" class="zlm"/>
+<circle cx="798.6" cy="230.0" r="0.9" class="zlm"/>
+<circle cx="798.6" cy="252.9" r="0.9" class="zlm"/>
+<circle cx="798.6" cy="275.7" r="0.9" class="zlm"/>
+<circle cx="798.6" cy="298.6" r="0.9" class="zlm"/>
+<circle cx="798.6" cy="321.5" r="0.9" class="zlm"/>
+<circle cx="798.6" cy="344.3" r="0.9" class="zlm"/>
+<circle cx="798.6" cy="367.2" r="0.9" class="zlm"/>
+<circle cx="798.6" cy="390.0" r="0.9" class="zlm"/>
+<circle cx="798.6" cy="412.9" r="0.9" class="zlm"/>
+<circle cx="798.6" cy="435.8" r="0.9" class="zlm"/>
+<circle cx="798.6" cy="458.6" r="0.9" class="zlm"/>
+<circle cx="798.6" cy="481.5" r="0.9" class="zlm"/>
+<circle cx="798.6" cy="504.3" r="0.9" class="zlm"/>
+<circle cx="821.5" cy="92.9" r="0.9" class="zlm"/>
+<circle cx="821.5" cy="115.7" r="0.9" class="zlm"/>
+<circle cx="821.5" cy="138.6" r="0.9" class="zlm"/>
+<circle cx="821.5" cy="161.4" r="0.9" class="zlm"/>
+<circle cx="821.5" cy="184.3" r="0.9" class="zlm"/>
+<circle cx="821.5" cy="207.2" r="0.9" class="zlm"/>
+<circle cx="821.5" cy="230.0" r="0.9" class="zlm"/>
+<circle cx="821.5" cy="252.9" r="0.9" class="zlm"/>
+<circle cx="821.5" cy="275.7" r="0.9" class="zlm"/>
+<circle cx="821.5" cy="298.6" r="0.9" class="zlm"/>
+<circle cx="821.5" cy="321.5" r="0.9" class="zlm"/>
+<circle cx="821.5" cy="344.3" r="0.9" class="zlm"/>
+<circle cx="821.5" cy="367.2" r="0.9" class="zlm"/>
+<circle cx="821.5" cy="390.0" r="0.9" class="zlm"/>
+<circle cx="821.5" cy="412.9" r="0.9" class="zlm"/>
+<circle cx="821.5" cy="435.8" r="0.9" class="zlm"/>
+<circle cx="821.5" cy="458.6" r="0.9" class="zlm"/>
+<circle cx="821.5" cy="481.5" r="0.9" class="zlm"/>
+<circle cx="821.5" cy="504.3" r="0.9" class="zlm"/>
+<circle cx="844.4" cy="92.9" r="0.9" class="zlm"/>
+<circle cx="844.4" cy="115.7" r="0.9" class="zlm"/>
+<circle cx="844.4" cy="138.6" r="0.9" class="zlm"/>
+<circle cx="844.4" cy="161.4" r="0.9" class="zlm"/>
+<circle cx="844.4" cy="184.3" r="0.9" class="zlm"/>
+<circle cx="844.4" cy="207.2" r="0.9" class="zlm"/>
+<circle cx="844.4" cy="230.0" r="0.9" class="zlm"/>
+<circle cx="844.4" cy="252.9" r="0.9" class="zlm"/>
+<circle cx="844.4" cy="275.7" r="0.9" class="zlm"/>
+<circle cx="844.4" cy="298.6" r="0.9" class="zlm"/>
+<circle cx="844.4" cy="321.5" r="0.9" class="zlm"/>
+<circle cx="844.4" cy="344.3" r="0.9" class="zlm"/>
+<circle cx="844.4" cy="367.2" r="0.9" class="zlm"/>
+<circle cx="844.4" cy="390.0" r="0.9" class="zlm"/>
+<circle cx="844.4" cy="412.9" r="0.9" class="zlm"/>
+<circle cx="844.4" cy="435.8" r="0.9" class="zlm"/>
+<circle cx="844.4" cy="458.6" r="0.9" class="zlm"/>
+<circle cx="844.4" cy="481.5" r="0.9" class="zlm"/>
+<circle cx="844.4" cy="504.3" r="0.9" class="zlm"/>
+<circle cx="867.2" cy="92.9" r="0.9" class="zlm"/>
+<circle cx="867.2" cy="115.7" r="0.9" class="zlm"/>
+<circle cx="867.2" cy="138.6" r="0.9" class="zlm"/>
+<circle cx="867.2" cy="161.4" r="0.9" class="zlm"/>
+<circle cx="867.2" cy="184.3" r="0.9" class="zlm"/>
+<circle cx="867.2" cy="207.2" r="0.9" class="zlm"/>
+<circle cx="867.2" cy="230.0" r="0.9" class="zlm"/>
+<circle cx="867.2" cy="252.9" r="0.9" class="zlm"/>
+<circle cx="867.2" cy="275.7" r="0.9" class="zlm"/>
+<circle cx="867.2" cy="298.6" r="0.9" class="zlm"/>
+<circle cx="867.2" cy="321.5" r="0.9" class="zlm"/>
+<circle cx="867.2" cy="344.3" r="0.9" class="zlm"/>
+<circle cx="867.2" cy="367.2" r="0.9" class="zlm"/>
+<circle cx="867.2" cy="390.0" r="0.9" class="zlm"/>
+<circle cx="867.2" cy="412.9" r="0.9" class="zlm"/>
+<circle cx="867.2" cy="435.8" r="0.9" class="zlm"/>
+<circle cx="867.2" cy="458.6" r="0.9" class="zlm"/>
+<circle cx="867.2" cy="481.5" r="0.9" class="zlm"/>
+<circle cx="867.2" cy="504.3" r="0.9" class="zlm"/>
+<polyline points="286.0,142.0 340.0,142.0 340.0,106.0 844.0,106.0" class="zv5"/>
+<polyline points="286.0,196.0 263.5,196.0 263.5,484.0 844.0,484.0" class="zgnd"/>
+<polyline points="394.0,106.0 394.0,133.0" class="zv5"/>
+<polyline points="394.0,169.0 394.0,484.0" class="zgnd"/>
+<circle cx="394.0" cy="106.0" r="3.2" class="zdot"/>
+<circle cx="394.0" cy="484.0" r="3.2" class="zdot"/>
+<polyline points="488.9,250.0 488.9,106.0" class="zv5"/>
+<circle cx="488.9" cy="106.0" r="3.2" class="zdot"/>
+<polyline points="466.0,250.0 466.0,484.0" class="zgnd"/>
+<circle cx="466.0" cy="484.0" r="3.2" class="zdot"/>
+<polyline points="596.9,250.0 596.9,106.0" class="zv5"/>
+<circle cx="596.9" cy="106.0" r="3.2" class="zdot"/>
+<polyline points="574.0,250.0 574.0,484.0" class="zgnd"/>
+<circle cx="574.0" cy="484.0" r="3.2" class="zdot"/>
+<polyline points="700.0,106.0 700.0,160.0 745.7,160.0" class="zv5"/>
+<circle cx="700.0" cy="106.0" r="3.2" class="zdot"/>
+<polyline points="700.0,430.0 745.7,430.0 745.7,484.0" class="zgnd"/>
+<circle cx="745.7" cy="484.0" r="3.2" class="zdot"/>
+<polyline points="322.0,142.0 322.0,178.0" class="zv5"/>
+<circle cx="322.0" cy="142.0" r="3.2" class="zdot"/>
+<polyline points="322.0,241.0 322.0,359.4 286.0,359.4" class="zv5"/>
+<polyline points="286.0,336.6 263.5,336.6" class="zgnd"/>
+<circle cx="263.5" cy="336.6" r="3.2" class="zdot"/>
+<polyline points="763.0,106.0 763.0,268.0" class="zv5"/>
+<circle cx="763.0" cy="106.0" r="3.2" class="zdot"/>
+<circle cx="763.0" cy="232.0" r="3.2" class="zdot"/>
+<polyline points="817.0,232.0 817.0,322.0" class="zload"/>
+<circle cx="817.0" cy="268.0" r="3.2" class="zdot"/>
+<polyline points="817.0,367.7 817.0,484.0" class="zgnd"/>
+<circle cx="817.0" cy="484.0" r="3.2" class="zdot"/>
+<polyline points="790.0,344.9 817.0,344.9" class="zl"/>
+<polyline points="286.0,268.0 511.7,268.0 511.7,250.0" class="zsig"/>
+<polyline points="286.0,290.9 619.7,290.9 619.7,250.0" class="zsig"/>
+<polyline points="286.0,313.7 664.0,313.7 664.0,344.9 718.0,344.9" class="zsig"/>
+<rect x="259.0" y="115.0" width="54.0" height="108.0" rx="2" class="zbox2"/>
+<circle cx="286.0" cy="142.0" r="4.4" class="zpad"/>
+<circle cx="286.0" cy="196.0" r="4.4" class="zpad"/>
+<text x="240.0" y="173.0" class="zt ztb" text-anchor="end">J1  5 V giriş (+ üstte / −)</text>
+<rect x="263.5" y="254.5" width="45.0" height="118.8" rx="2" class="zbox2"/>
+<circle cx="286.0" cy="268.0" r="4.4" class="zpad"/>
+<text x="240.0" y="272.0" class="ztm" text-anchor="end">G32 → servo sol</text>
+<circle cx="286.0" cy="290.9" r="4.4" class="zpad"/>
+<text x="240.0" y="294.9" class="ztm" text-anchor="end">G33 → servo sağ</text>
+<circle cx="286.0" cy="313.7" r="4.4" class="zpad"/>
+<text x="240.0" y="317.7" class="ztm" text-anchor="end">G14 → buzzer</text>
+<circle cx="286.0" cy="336.6" r="4.4" class="zpad"/>
+<text x="240.0" y="340.6" class="ztm" text-anchor="end">GND</text>
+<circle cx="286.0" cy="359.4" r="4.4" class="zpad"/>
+<text x="240.0" y="363.4" class="ztm" text-anchor="end">5V → ESP32 5V pini</text>
+<text x="240.0" y="243.0" class="zt ztb" text-anchor="end">H1 · ESP32'ye (dişi-dişi kablo)</text>
+<polygon points="304.0,187.0 340.0,187.0 322.0,232.0" class="zbox"/>
+<line x1="304.0" y1="232.0" x2="340.0" y2="232.0" class="zl"/>
+<polyline points="322.0,178.0 322.0,187.0" class="zl"/>
+<polyline points="322.0,232.0 322.0,241.0" class="zl"/>
+<text x="344.5" y="218.0" class="zts" text-anchor="start">D1 1N5819</text>
+<rect x="376.0" y="133.0" width="36.0" height="36.0" rx="6" class="zbox"/>
+<text x="416.5" y="159.5" class="zts" text-anchor="start">C1 1000 µF (+ üstte)</text>
+<rect x="452.5" y="236.5" width="72.9" height="27.0" rx="1" class="zbox2"/>
+<circle cx="466.0" cy="250.0" r="4.4" class="zpad"/>
+<circle cx="488.9" cy="250.0" r="4.4" class="zpad"/>
+<circle cx="511.7" cy="250.0" r="4.4" class="zpad"/>
+<text x="488.9" y="216.0" class="zts" text-anchor="middle">S1 servo SOL</text>
+<rect x="560.5" y="236.5" width="72.9" height="27.0" rx="1" class="zbox2"/>
+<circle cx="574.0" cy="250.0" r="4.4" class="zpad"/>
+<circle cx="596.9" cy="250.0" r="4.4" class="zpad"/>
+<circle cx="619.7" cy="250.0" r="4.4" class="zpad"/>
+<text x="596.9" y="216.0" class="zts" text-anchor="middle">S2 servo SAĞ</text>
+<circle cx="700.0" cy="160.0" r="4.4" class="zpad"/>
+<circle cx="700.0" cy="430.0" r="4.4" class="zpad"/>
+<circle cx="722.9" cy="160.0" r="4.4" class="zpad"/>
+<circle cx="722.9" cy="430.0" r="4.4" class="zpad"/>
+<circle cx="745.7" cy="160.0" r="4.4" class="zpad"/>
+<circle cx="745.7" cy="430.0" r="4.4" class="zpad"/>
+<text x="722.5" y="195.5" class="zts" text-anchor="middle">H2 +5 V</text>
+<text x="722.5" y="405.0" class="zts" text-anchor="middle">H2 GND</text>
+<text x="722.5" y="465.5" class="zts" text-anchor="middle">sensör beslemesi</text>
+<circle cx="790.0" cy="268.0" r="28.8" class="zbox"/>
+<text x="790.0" y="272.0" class="zts" text-anchor="middle">BZ1</text>
+<circle cx="763.0" cy="268.0" r="4.4" class="zpad"/>
+<circle cx="817.0" cy="268.0" r="4.4" class="zpad"/>
+<text x="749.5" y="303.5" class="ztm" text-anchor="middle">+</text>
+<rect x="772.0" y="223.0" width="32.4" height="18.0" rx="1" class="zbox"/>
+<polyline points="763.0,232.0 772.0,232.0" class="zl"/>
+<polyline points="804.4,232.0 817.0,232.0" class="zl"/>
+<text x="790.0" y="210.4" class="zts" text-anchor="middle">D4 1N4148</text>
+<circle cx="817.0" cy="322.0" r="4.4" class="zpad"/>
+<text x="827.0" y="326.0" class="ztm" text-anchor="start">C</text>
+<circle cx="817.0" cy="344.9" r="4.4" class="zpad"/>
+<text x="827.0" y="348.9" class="ztm" text-anchor="start">B</text>
+<circle cx="817.0" cy="367.7" r="4.4" class="zpad"/>
+<text x="827.0" y="371.7" class="ztm" text-anchor="start">E</text>
+<text x="888.0" y="344.0" class="zt ztb" text-anchor="start">Q3 2N2222A</text>
+<rect x="728.8" y="333.2" width="50.4" height="23.4" rx="3" class="zbox"/>
+<polyline points="718.0,344.9 728.8,344.9" class="zl"/>
+<polyline points="779.2,344.9 790.0,344.9" class="zl"/>
+<circle cx="718.0" cy="344.9" r="4.4" class="zpad"/>
+<circle cx="790.0" cy="344.9" r="4.4" class="zpad"/>
+<text x="754.0" y="360.9" class="zts" text-anchor="middle">R5 1 kΩ</text>
+<text x="20.0" y="560.0" class="zts" text-anchor="start">Pompasız sistemde kartta yalnız 5 V dağıtımı, servo başlıkları, sensör beslemesi ve siren sürücüsü var.</text>
+<text x="20.0" y="578.0" class="zts" text-anchor="start">D1 (1N5819): adaptörün 5 V'unu ESP32'ye verir; ESP32 USB'ye takılıyken iki kaynağın çakışmasını önler.</text>
+<text x="20.0" y="596.0" class="zts" text-anchor="start">Diyotların çizgili ucu (katot) ok yönündedir: D1'de ESP32 tarafı, D4'te +5 V tarafı.</text>
+<text x="20.0" y="614.0" class="zts" text-anchor="start">2N2222A (düz yüz size dönük): E – B – C. Çizimde C-B-E sırasıyla dikey. BC337'de sıra C – B – E: datasheet'e bakın.</text>
+<text x="20.0" y="632.0" class="zts" text-anchor="start">Servo başlığı pin sırası: − (kahve) · + (kırmızı) · S (turuncu). Servolar ESP32 genişletme kartından beslenmez.</text>
+<text x="20.0" y="650.0" class="zts" text-anchor="start">Sensörlerin 5 V ve GND'si H2'den, 3,3 V'luk sensörler (OLED, yağmur, LS1-LV) ESP32'nin 3V3 pininden. GPIO27 boş.</text>
+</svg>

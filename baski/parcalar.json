@@ -1,0 +1,422 @@
+[
+ {
+  "ad": "yol_modulu_sol",
+  "adet": 1,
+  "renk": "gri",
+  "olcu": [
+   185.0,
+   122.3,
+   43.0
+  ],
+  "hacim_cm3": 847.5,
+  "gram": 187.5,
+  "toplam_gram": 187.5,
+  "sizdirmaz": true,
+  "dolgu": 10
+ },
+ {
+  "ad": "yol_modulu_orta",
+  "adet": 1,
+  "renk": "gri",
+  "olcu": [
+   185.0,
+   49.7,
+   43.0
+  ],
+  "hacim_cm3": 197.4,
+  "gram": 60.0,
+  "toplam_gram": 60.0,
+  "sizdirmaz": true,
+  "dolgu": 10
+ },
+ {
+  "ad": "yol_modulu_sag",
+  "adet": 1,
+  "renk": "gri",
+  "olcu": [
+   185.0,
+   122.3,
+   43.0
+  ],
+  "hacim_cm3": 853.4,
+  "gram": 187.7,
+  "toplam_gram": 187.7,
+  "sizdirmaz": true,
+  "dolgu": 10
+ },
+ {
+  "ad": "kopru",
+  "adet": 1,
+  "renk": "beyaz",
+  "olcu": [
+   220.0,
+   76.0,
+   20.0
+  ],
+  "hacim_cm3": 152.9,
+  "gram": 89.2,
+  "toplam_gram": 89.2,
+  "sizdirmaz": true,
+  "dolgu": 20
+ },
+ {
+  "ad": "oled_cercevesi",
+  "adet": 1,
+  "renk": "siyah",
+  "olcu": [
+   34.0,
+   32.0,
+   14.2
+  ],
+  "hacim_cm3": 2.8,
+  "gram": 3.5,
+  "toplam_gram": 3.5,
+  "sizdirmaz": true,
+  "dolgu": 25
+ },
+ {
+  "ad": "trafik_isigi",
+  "adet": 2,
+  "renk": "siyah",
+  "olcu": [
+   12.0,
+   14.0,
+   107.0
+  ],
+  "hacim_cm3": 5.0,
+  "gram": 6.3,
+  "toplam_gram": 12.6,
+  "sizdirmaz": true,
+  "dolgu": 25
+ },
+ {
+  "ad": "kule_taban",
+  "adet": 1,
+  "renk": "beyaz",
+  "olcu": [
+   90.0,
+   100.0,
+   26.0
+  ],
+  "hacim_cm3": 59.0,
+  "gram": 41.8,
+  "toplam_gram": 41.8,
+  "sizdirmaz": true,
+  "dolgu": 25
+ },
+ {
+  "ad": "kule_direk",
+  "adet": 2,
+  "renk": "beyaz",
+  "olcu": [
+   20.0,
+   20.0,
+   160.0
+  ],
+  "hacim_cm3": 27.0,
+  "gram": 30.4,
+  "toplam_gram": 60.7,
+  "sizdirmaz": true,
+  "dolgu": 25
+ },
+ {
+  "ad": "kule_baglanti",
+  "adet": 1,
+  "renk": "beyaz",
+  "olcu": [
+   15.0,
+   15.0,
+   30.0
+  ],
+  "hacim_cm3": 6.8,
+  "gram": 5.1,
+  "toplam_gram": 5.1,
+  "sizdirmaz": true,
+  "dolgu": 40
+ },
+ {
+  "ad": "sise_rafi",
+  "adet": 1,
+  "renk": "beyaz",
+  "olcu": [
+   90.0,
+   100.0,
+   20.0
+  ],
+  "hacim_cm3": 48.9,
+  "gram": 37.1,
+  "toplam_gram": 37.1,
+  "sizdirmaz": true,
+  "dolgu": 25
+ },
+ {
+  "ad": "sise_halkasi",
+  "adet": 1,
+  "renk": "beyaz",
+  "olcu": [
+   72.0,
+   72.0,
+   15.0
+  ],
+  "hacim_cm3": 8.8,
+  "gram": 10.1,
+  "toplam_gram": 10.1,
+  "sizdirmaz": true,
+  "dolgu": 25
+ },
+ {
+  "ad": "musluk_askisi",
+  "adet": 1,
+  "renk": "beyaz",
+  "olcu": [
+   28.0,
+   46.0,
+   10.5
+  ],
+  "hacim_cm3": 3.7,
+  "gram": 4.5,
+  "toplam_gram": 4.5,
+  "sizdirmaz": true,
+  "dolgu": 25
+ },
+ {
+  "ad": "kamera_diregi",
+  "adet": 1,
+  "renk": "beyaz",
+  "olcu": [
+   50.0,
+   50.0,
+   211.0
+  ],
+  "hacim_cm3": 47.1,
+  "gram": 48.4,
+  "toplam_gram": 48.4,
+  "sizdirmaz": true,
+  "dolgu": 25
+ },
+ {
+  "ad": "kamera_tablasi",
+  "adet": 1,
+  "renk": "beyaz",
+  "olcu": [
+   41.0,
+   44.0,
+   17.0
+  ],
+  "hacim_cm3": 9.3,
+  "gram": 9.2,
+  "toplam_gram": 9.2,
+  "sizdirmaz": true,
+  "dolgu": 25
+ },
+ {
+  "ad": "elektronik_kutusu",
+  "adet": 1,
+  "renk": "siyah",
+  "olcu": [
+   120.0,
+   130.0,
+   50.0
+  ],
+  "hacim_cm3": 117.4,
+  "gram": 114.2,
+  "toplam_gram": 114.2,
+  "sizdirmaz": true,
+  "dolgu": 25
+ },
+ {
+  "ad": "elektronik_kapak",
+  "adet": 1,
+  "renk": "siyah",
+  "olcu": [
+   120.0,
+   130.0,
+   2.0
+  ],
+  "hacim_cm3": 27.9,
+  "gram": 35.4,
+  "toplam_gram": 35.4,
+  "sizdirmaz": true,
+  "dolgu": 25
+ },
+ {
+  "ad": "raf_ayagi",
+  "adet": 4,
+  "renk": "siyah",
+  "olcu": [
+   12.0,
+   12.0,
+   123.8
+  ],
+  "hacim_cm3": 17.8,
+  "gram": 10.9,
+  "toplam_gram": 43.4,
+  "sizdirmaz": true,
+  "dolgu": 20
+ },
+ {
+  "ad": "kaide_ayagi",
+  "adet": 6,
+  "renk": "gri",
+  "olcu": [
+   30.0,
+   30.0,
+   95.0
+  ],
+  "hacim_cm3": 25.2,
+  "gram": 28.2,
+  "toplam_gram": 169.5,
+  "sizdirmaz": true,
+  "dolgu": 20
+ },
+ {
+  "ad": "hortum_klipsi",
+  "adet": 8,
+  "renk": "beyaz",
+  "olcu": [
+   20.4,
+   10.0,
+   6.0
+  ],
+  "hacim_cm3": 0.4,
+  "gram": 0.6,
+  "toplam_gram": 4.4,
+  "sizdirmaz": true,
+  "dolgu": 25
+ },
+ {
+  "ad": "kablo_klipsi",
+  "adet": 6,
+  "renk": "gri",
+  "olcu": [
+   19.3,
+   14.0,
+   8.0
+  ],
+  "hacim_cm3": 1.0,
+  "gram": 1.3,
+  "toplam_gram": 7.5,
+  "sizdirmaz": true,
+  "dolgu": 25
+ },
+ {
+  "ad": "araba",
+  "adet": 3,
+  "renk": "sari",
+  "olcu": [
+   22.0,
+   44.0,
+   17.0
+  ],
+  "hacim_cm3": 9.7,
+  "gram": 5.6,
+  "toplam_gram": 16.7,
+  "sizdirmaz": true,
+  "dolgu": 15
+ },
+ {
+  "ad": "bariyer_kutusu",
+  "adet": 2,
+  "renk": "sari",
+  "olcu": [
+   48.0,
+   22.0,
+   30.0
+  ],
+  "hacim_cm3": 15.0,
+  "gram": 12.1,
+  "toplam_gram": 24.2,
+  "sizdirmaz": true,
+  "dolgu": 25
+ },
+ {
+  "ad": "bariyer_kol",
+  "adet": 2,
+  "renk": "beyaz",
+  "olcu": [
+   88.0,
+   16.0,
+   4.0
+  ],
+  "hacim_cm3": 3.4,
+  "gram": 3.7,
+  "toplam_gram": 7.4,
+  "sizdirmaz": true,
+  "dolgu": 25
+ },
+ {
+  "ad": "hcsr04_tutucu",
+  "adet": 1,
+  "renk": "siyah",
+  "olcu": [
+   72.0,
+   26.0,
+   14.0
+  ],
+  "hacim_cm3": 5.0,
+  "gram": 6.3,
+  "toplam_gram": 6.3,
+  "sizdirmaz": true,
+  "dolgu": 25
+ },
+ {
+  "ad": "samandira_askisi",
+  "adet": 2,
+  "renk": "beyaz",
+  "olcu": [
+   10.0,
+   110.0,
+   20.0
+  ],
+  "hacim_cm3": 7.5,
+  "gram": 8.4,
+  "toplam_gram": 16.8,
+  "sizdirmaz": true,
+  "dolgu": 25
+ },
+ {
+  "ad": "samandira_rafi",
+  "adet": 2,
+  "renk": "beyaz",
+  "olcu": [
+   26.0,
+   22.0,
+   20.0
+  ],
+  "hacim_cm3": 2.7,
+  "gram": 2.9,
+  "toplam_gram": 5.8,
+  "sizdirmaz": true,
+  "dolgu": 25
+ },
+ {
+  "ad": "yagmur_basligi",
+  "adet": 1,
+  "renk": "beyaz",
+  "olcu": [
+   62.0,
+   48.0,
+   25.0
+  ],
+  "hacim_cm3": 13.8,
+  "gram": 17.5,
+  "toplam_gram": 17.5,
+  "sizdirmaz": true,
+  "dolgu": 25
+ },
+ {
+  "ad": "tahliye_izgarasi",
+  "adet": 1,
+  "renk": "siyah",
+  "olcu": [
+   25.0,
+   25.0,
+   6.0
+  ],
+  "hacim_cm3": 1.0,
+  "gram": 1.3,
+  "toplam_gram": 1.3,
+  "sizdirmaz": true,
+  "dolgu": 25
+ }
+]

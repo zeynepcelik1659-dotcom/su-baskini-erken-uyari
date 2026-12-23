@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 430" role="img" aria-label="Sistemin bilgi akışı">
+<style>
+.zbg{fill:var(--z-bg,#ffffff)}
+.zt{fill:var(--z-ink,#1c2630);font-family:"IBM Plex Sans","Segoe UI",Arial,sans-serif;font-size:12.5px}
+.zts{fill:var(--z-muted,#55687a);font-family:"IBM Plex Sans","Segoe UI",Arial,sans-serif;font-size:11px}
+.ztb{font-weight:700}
+.ztm{font-family:"IBM Plex Mono",Consolas,monospace;font-size:11px;fill:var(--z-ink,#1c2630)}
+.zl{stroke:var(--z-ink,#1c2630);stroke-width:1.4;fill:none}
+.zlm{stroke:var(--z-muted,#8a99a8);stroke-width:1;fill:none}
+.zlk{stroke:var(--z-muted,#8a99a8);stroke-width:1;fill:none;stroke-dasharray:4 3}
+.zdim{stroke:var(--z-dim,#c2410c);stroke-width:1;fill:none}
+.zdt{fill:var(--z-dim,#c2410c);font-family:"IBM Plex Mono",Consolas,monospace;font-size:11px}
+.zkutu{fill:var(--z-kutu,#dbe9f3);fill-opacity:.55;stroke:var(--z-ink,#1c2630);stroke-width:1.2}
+.zxps{fill:var(--z-xps,#e9e1cf);stroke:var(--z-muted,#8a99a8);stroke-width:1}
+.zyol{fill:var(--z-yol,#4a5058);stroke:none}
+.zyol2{fill:var(--z-yol2,#8b939c);stroke:none}
+.zsu{fill:var(--z-su,#2f86d8);fill-opacity:.45}
+.zsul{stroke:var(--z-su,#2f86d8);stroke-width:2.4;fill:none}
+.zsul2{stroke:var(--z-su2,#12a6a0);stroke-width:2.4;fill:none}
+.zbeyaz{fill:var(--z-parca,#ffffff);stroke:var(--z-ink,#1c2630);stroke-width:1}
+.zsari{fill:var(--z-sari,#f0b429);stroke:var(--z-ink,#1c2630);stroke-width:1}
+.zkir{fill:var(--z-kir,#d9443a)}
+.zpcb{fill:var(--z-pcb,#1f6fb8);stroke:var(--z-ink,#1c2630);stroke-width:1}
+.zkop{fill:var(--z-kopru,#b9bcb8);stroke:var(--z-ink,#1c2630);stroke-width:1}
+.zkart{fill:var(--z-kart,#e4efe0);stroke:var(--z-ink,#1c2630);stroke-width:1.4}
+.zbox{fill:var(--z-box,#f4f7f9);stroke:var(--z-ink,#1c2630);stroke-width:1.2}
+.zbox2{fill:var(--z-box2,#eaf2fb);stroke:var(--z-ink,#1c2630);stroke-width:1.2}
+.zv12{stroke:var(--z-v12,#c92a2a);stroke-width:2.2;fill:none}
+.zv5{stroke:var(--z-v5,#e8590c);stroke-width:2.2;fill:none}
+.zgnd{stroke:var(--z-gnd,#1c2630);stroke-width:2.2;fill:none}
+.zsig{stroke:var(--z-sig,#1971c2);stroke-width:1.8;fill:none;stroke-dasharray:6 3}
+.zload{stroke:var(--z-load,#868e96);stroke-width:2.2;fill:none}
+.zpad{fill:var(--z-pad,#c8a24a);stroke:var(--z-ink,#1c2630);stroke-width:.6}
+.zdot{fill:var(--z-ink,#1c2630)}
+.zno{fill:var(--z-no,#0d67b3)}
+.znot{fill:#ffffff;font-family:"IBM Plex Sans","Segoe UI",Arial,sans-serif;font-size:10.5px;font-weight:700}
+.zok{fill:var(--z-ink,#1c2630)}
+</style>
+<rect class="zbg" x="0" y="0" width="980" height="430"/>
+<text x="20.0" y="26.0" class="zt ztb" text-anchor="start">Bilgi akışı: ölçüm → karar → eylem → izleme</text>
+<rect x="20.0" y="50.0" width="240.0" height="210.0" rx="8" class="zbox"/>
+<text x="32.0" y="72.0" class="zt ztb" text-anchor="start">Ölçüm (sahada)</text>
+<text x="32.0" y="90.0" class="zts" text-anchor="start">8 · HC-SR04 ultrasonik → GPIO25/26</text>
+<text x="32.0" y="105.0" class="zts" text-anchor="start">9 · şamandıra 1 (15 mm) → GPIO4</text>
+<text x="32.0" y="120.0" class="zts" text-anchor="start">10 · şamandıra 2 (30 mm) → GPIO13</text>
+<text x="32.0" y="135.0" class="zts" text-anchor="start">13 · yağmur sensörü → GPIO36</text>
+<text x="32.0" y="150.0" class="zts" text-anchor="start">arıza butonu → GPIO35</text>
+<text x="32.0" y="165.0" class="zts" text-anchor="start"></text>
+<text x="32.0" y="180.0" class="zts" text-anchor="start">11 · kamera → USB → sunucu</text>
+<rect x="330.0" y="50.0" width="300.0" height="210.0" rx="8" class="zbox2"/>
+<text x="342.0" y="72.0" class="zt ztb" text-anchor="start">27 · ESP32 (her 0,5 s)</text>
+<text x="342.0" y="90.0" class="zts" text-anchor="start">1. Ölç: 5 ölçümün ortancası</text>
+<text x="342.0" y="105.0" class="zts" text-anchor="start">2. Denetle: sensörler birbirini kontrol</text>
+<text x="342.0" y="120.0" class="zts" text-anchor="start">3. Birleştir: güvenilirlerin en derini</text>
+<text x="342.0" y="135.0" class="zts" text-anchor="start">4. Tahmin: eğim → kritiğe kalan süre</text>
+<text x="342.0" y="150.0" class="zts" text-anchor="start">5. Karar: NORMAL · İZLEME · YÜKSEK</text>
+<text x="342.0" y="165.0" class="zts" text-anchor="start">6. Uygula + telemetri (1 s)</text>
+<text x="342.0" y="180.0" class="zts" text-anchor="start"></text>
+<text x="342.0" y="195.0" class="zts" text-anchor="start">Wi-Fi koparsa da karar kartta verilir.</text>
+<rect x="710.0" y="50.0" width="250.0" height="210.0" rx="8" class="zbox"/>
+<text x="722.0" y="72.0" class="zt ztb" text-anchor="start">Müdahale (sahada)</text>
+<text x="722.0" y="90.0" class="zts" text-anchor="start">14–15 · bariyerler → GPIO32/33</text>
+<text x="722.0" y="105.0" class="zts" text-anchor="start">16–17 · trafik ışıkları → 19/18/23</text>
+<text x="722.0" y="120.0" class="zts" text-anchor="start">18 · OLED (köprüde) → I2C 21/22</text>
+<text x="722.0" y="135.0" class="zts" text-anchor="start">siren (buzzer) → GPIO14</text>
+<text x="722.0" y="150.0" class="zts" text-anchor="start"></text>
+<text x="722.0" y="165.0" class="zts" text-anchor="start">Su devresi pompasız: yağış ve</text>
+<text x="722.0" y="180.0" class="zts" text-anchor="start">tahliye musluklarla ayarlanır.</text>
+<rect x="330.0" y="310.0" width="300.0" height="100.0" rx="8" class="zbox"/>
+<text x="342.0" y="332.0" class="zt ztb" text-anchor="start">Sunucu (dizüstü · Python)</text>
+<text x="342.0" y="350.0" class="zts" text-anchor="start">kayıt (SQLite) · olay günlüğü · risk skoru</text>
+<text x="342.0" y="365.0" class="zts" text-anchor="start">kamera ölçümü (OpenCV) · alarm · rota (Dijkstra)</text>
+<text x="342.0" y="380.0" class="zts" text-anchor="start">FastAPI + WebSocket</text>
+<rect x="710.0" y="310.0" width="250.0" height="100.0" rx="8" class="zbox"/>
+<text x="722.0" y="332.0" class="zt ztb" text-anchor="start">Panel (tarayıcı / telefon)</text>
+<text x="722.0" y="350.0" class="zts" text-anchor="start">canlı ölçüm, grafik, dijital ikiz</text>
+<text x="722.0" y="365.0" class="zts" text-anchor="start">alternatif rota haritası, olaylar</text>
+<text x="722.0" y="380.0" class="zts" text-anchor="start">komutlar: mod, bariyer, arıza</text>
+<rect x="20.0" y="310.0" width="240.0" height="100.0" rx="8" class="zbox"/>
+<text x="32.0" y="332.0" class="zt ztb" text-anchor="start">Kamera (11)</text>
+<text x="32.0" y="350.0" class="zts" text-anchor="start">cetvel üzerinde su çizgisi</text>
+<text x="32.0" y="365.0" class="zts" text-anchor="start">USB → sunucu</text>
+<text x="32.0" y="380.0" class="zts" text-anchor="start">ölçüm karta 'KAM x' komutuyla</text>
+<line x1="260.0" y1="150.0" x2="330.0" y2="150.0" class="zl"/>
+<polygon points="330.0,150.0 324.0,153.0 324.0,147.0" class="zok"/>
+<line x1="630.0" y1="150.0" x2="710.0" y2="150.0" class="zl"/>
+<polygon points="710.0,150.0 704.0,153.0 704.0,147.0" class="zok"/>
+<line x1="260.0" y1="360.0" x2="330.0" y2="360.0" class="zl"/>
+<polygon points="330.0,360.0 324.0,363.0 324.0,357.0" class="zok"/>
+<line x1="630.0" y1="360.0" x2="710.0" y2="360.0" class="zl"/>
+<polygon points="710.0,360.0 704.0,363.0 704.0,357.0" class="zok"/>
+<polygon points="630.0,372.0 636.0,369.0 636.0,375.0" class="zok"/>
+<line x1="630.0" y1="372.0" x2="710.0" y2="372.0" class="zl"/>
+<line x1="440.0" y1="260.0" x2="440.0" y2="310.0" class="zl"/>
+<polygon points="440.0,310.0 437.0,304.0 443.0,304.0" class="zok"/>
+<line x1="520.0" y1="310.0" x2="520.0" y2="260.0" class="zl"/>
+<polygon points="520.0,260.0 523.0,266.0 517.0,266.0" class="zok"/>
+<text x="434.0" y="286.0" class="zts" text-anchor="end">telemetri (JSON, 1 s)</text>
+<text x="434.0" y="300.0" class="zts" text-anchor="end">USB seri ya da Wi-Fi/MQTT</text>
+<text x="526.0" y="290.0" class="zts" text-anchor="start">komutlar · KAM x</text>
+<text x="670.0" y="354.0" class="zts" text-anchor="middle">canlı</text>
+<text x="670.0" y="388.0" class="zts" text-anchor="middle">komut</text>
+</svg>

@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+
+# Çalışırken oluşan kayıt ve ayarlar
+*.sqlite
+sunucu/harita/harita.json
+sunucu/harita/yuklenen.*
+sunucu/static/leaflet/

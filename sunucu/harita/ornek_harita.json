@@ -1,0 +1,222 @@
+{
+ "ad": "Örnek şehir: Alt Geçit 1 ve çevresi",
+ "resim": "ornek_harita.svg",
+ "genislik": 1200,
+ "yukseklik": 800,
+ "dugumler": [
+  {
+   "id": "A",
+   "ad": "A Mahallesi",
+   "x": 60,
+   "y": 430,
+   "durak": true
+  },
+  {
+   "id": "K1",
+   "ad": "Batı Kavşağı",
+   "x": 200,
+   "y": 430,
+   "durak": false
+  },
+  {
+   "id": "AGB",
+   "ad": "Alt geçit batı girişi",
+   "x": 520,
+   "y": 430,
+   "durak": false
+  },
+  {
+   "id": "AGD",
+   "ad": "Alt geçit doğu girişi",
+   "x": 680,
+   "y": 430,
+   "durak": false
+  },
+  {
+   "id": "K2",
+   "ad": "Doğu Kavşağı",
+   "x": 1000,
+   "y": 430,
+   "durak": false
+  },
+  {
+   "id": "B",
+   "ad": "B Merkez",
+   "x": 1140,
+   "y": 430,
+   "durak": true
+  },
+  {
+   "id": "N1",
+   "ad": "Kuzey-Batı",
+   "x": 200,
+   "y": 200,
+   "durak": false
+  },
+  {
+   "id": "N2",
+   "ad": "Kuzey Meydanı",
+   "x": 600,
+   "y": 200,
+   "durak": true
+  },
+  {
+   "id": "N3",
+   "ad": "Kuzey-Doğu",
+   "x": 1000,
+   "y": 200,
+   "durak": false
+  },
+  {
+   "id": "S1",
+   "ad": "Güney-Batı",
+   "x": 200,
+   "y": 650,
+   "durak": false
+  },
+  {
+   "id": "S2",
+   "ad": "Güney Meydanı",
+   "x": 600,
+   "y": 650,
+   "durak": true
+  },
+  {
+   "id": "S3",
+   "ad": "Güney-Doğu",
+   "x": 1000,
+   "y": 650,
+   "durak": false
+  }
+ ],
+ "kenarlar": [
+  {
+   "id": "e1",
+   "a": "A",
+   "b": "K1",
+   "ad": "Atatürk Cd.",
+   "sure_dk": 1.0,
+   "sensor": null,
+   "ara": []
+  },
+  {
+   "id": "e2",
+   "a": "K1",
+   "b": "AGB",
+   "ad": "Atatürk Cd.",
+   "sure_dk": 1.5,
+   "sensor": null,
+   "ara": []
+  },
+  {
+   "id": "e3",
+   "a": "AGB",
+   "b": "AGD",
+   "ad": "Alt Geçit 1 (maket)",
+   "sure_dk": 0.5,
+   "sensor": "altgecit1",
+   "ara": []
+  },
+  {
+   "id": "e4",
+   "a": "AGD",
+   "b": "K2",
+   "ad": "Atatürk Cd.",
+   "sure_dk": 1.5,
+   "sensor": null,
+   "ara": []
+  },
+  {
+   "id": "e5",
+   "a": "K2",
+   "b": "B",
+   "ad": "Atatürk Cd.",
+   "sure_dk": 1.0,
+   "sensor": null,
+   "ara": []
+  },
+  {
+   "id": "e6",
+   "a": "K1",
+   "b": "N1",
+   "ad": "Batı Bağlantı",
+   "sure_dk": 1.5,
+   "sensor": null,
+   "ara": []
+  },
+  {
+   "id": "e7",
+   "a": "N1",
+   "b": "N2",
+   "ad": "Kuzey Sk.",
+   "sure_dk": 2.0,
+   "sensor": null,
+   "ara": []
+  },
+  {
+   "id": "e8",
+   "a": "N2",
+   "b": "N3",
+   "ad": "Kuzey Sk.",
+   "sure_dk": 2.0,
+   "sensor": null,
+   "ara": []
+  },
+  {
+   "id": "e9",
+   "a": "N3",
+   "b": "K2",
+   "ad": "Doğu Bağlantı",
+   "sure_dk": 1.5,
+   "sensor": null,
+   "ara": []
+  },
+  {
+   "id": "e10",
+   "a": "K1",
+   "b": "S1",
+   "ad": "Batı Bağlantı",
+   "sure_dk": 1.5,
+   "sensor": null,
+   "ara": []
+  },
+  {
+   "id": "e11",
+   "a": "S1",
+   "b": "S2",
+   "ad": "Güney Sk.",
+   "sure_dk": 2.5,
+   "sensor": null,
+   "ara": []
+  },
+  {
+   "id": "e12",
+   "a": "S2",
+   "b": "S3",
+   "ad": "Güney Sk.",
+   "sure_dk": 2.5,
+   "sensor": null,
+   "ara": []
+  },
+  {
+   "id": "e13",
+   "a": "S3",
+   "b": "K2",
+   "ad": "Doğu Bağlantı",
+   "sure_dk": 1.5,
+   "sensor": null,
+   "ara": []
+  },
+  {
+   "id": "e14",
+   "a": "N2",
+   "b": "S2",
+   "ad": "Köprü Cd. (üst geçit)",
+   "sure_dk": 2.5,
+   "sensor": null,
+   "ara": []
+  }
+ ],
+ "baslangic": "A",
+ "hedef": "B"
+}

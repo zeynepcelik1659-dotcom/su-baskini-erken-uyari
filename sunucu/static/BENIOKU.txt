@@ -1,0 +1,1 @@
+Bu klasore "python leaflet_indir.py" Leaflet kutuphanesini indirir (internetsiz sunum icin).

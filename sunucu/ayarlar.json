@@ -1,0 +1,39 @@
+{
+  "kaynak": "simulasyon",
+  "harita": "gercek",
+  "seri_port": "COM5",
+  "seri_baud": 115200,
+  "mqtt_sunucu": "127.0.0.1",
+  "mqtt_port": 1883,
+  "mqtt_telemetri": "subaskini/altgecit1/telemetri",
+  "mqtt_komut": "subaskini/altgecit1/komut",
+  "kamera": {
+    "etkin": false,
+    "adres": "",
+    "indeks": 0,
+    "genislik": 1280,
+    "yukseklik": 720,
+    "pozlama": null,
+    "roi_x0": 610,
+    "roi_x1": 650,
+    "y_0mm": 600,
+    "y_50mm": 350,
+    "hsv_alt": [
+      90,
+      60,
+      40
+    ],
+    "hsv_ust": [
+      130,
+      255,
+      255
+    ],
+    "dolu_oran": 0.45
+  },
+  "veritabani": "kayitlar.sqlite",
+  "telegram": {
+    "token": "",
+    "sohbet_id": ""
+  },
+  "port": 8000
+}

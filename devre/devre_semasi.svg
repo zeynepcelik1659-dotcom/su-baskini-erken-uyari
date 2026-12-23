@@ -1,0 +1,228 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1200" width="1440" height="1200" role="img" aria-label="Su baskını prototipi devre şeması">
+<style>
+.bg{fill:var(--sch-bg,#ffffff)}
+.box{fill:var(--sch-box,#f6f7f9);stroke:var(--sch-ink,#1f2328);stroke-width:1.3}
+.box2{fill:var(--sch-box2,#fbfbfc);stroke:var(--sch-muted,#8c959f);stroke-width:1}
+.mcu{fill:var(--sch-mcu,#e7f0fb);stroke:var(--sch-ink,#1f2328);stroke-width:2}
+.sec{fill:none;stroke:var(--sch-muted,#8c959f);stroke-width:1;stroke-dasharray:6 5}
+.t{fill:var(--sch-ink,#1f2328);font-family:"Segoe UI",Arial,sans-serif;font-size:13px}
+.tb{font-weight:700}
+.th{font-size:15px;font-weight:700}
+.ts{fill:var(--sch-muted2,#4b535c);font-family:"Segoe UI",Arial,sans-serif;font-size:11.5px}
+.pn{fill:var(--sch-ink,#1f2328);font-family:Consolas,"Cascadia Mono",monospace;font-size:11.5px;font-weight:600}
+.w{fill:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round}
+.cmp{fill:var(--sch-bg,#ffffff);stroke:var(--sch-ink,#1f2328);stroke-width:1.6}
+.cmpl{stroke:var(--sch-ink,#1f2328);stroke-width:2}
+.ms line,.ms circle{stroke:var(--sch-ink,#1f2328);stroke-width:1.8;fill:none}
+.gs line{stroke:var(--sch-ink,#1f2328);stroke-width:1.8}
+.fl{fill:var(--sch-bg,#ffffff);stroke-width:1.6}
+.flt{font-family:Consolas,"Cascadia Mono",monospace;font-size:11.5px;font-weight:700}
+.v12{stroke:var(--sch-v12,#c92a2a)} .fv12{fill:var(--sch-v12,#c92a2a)} .tv12{fill:var(--sch-v12,#c92a2a)}
+.v5{stroke:var(--sch-v5,#e8590c)} .fv5{fill:var(--sch-v5,#e8590c)} .tv5{fill:var(--sch-v5,#e8590c)}
+.v33{stroke:var(--sch-v33,#2b8a3e)} .fv33{fill:var(--sch-v33,#2b8a3e)} .tv33{fill:var(--sch-v33,#2b8a3e)}
+.sig{stroke:var(--sch-sig,#1971c2)} .fsig{fill:var(--sch-sig,#1971c2)} .tsig{fill:var(--sch-sig,#1971c2)}
+.sig5{stroke:var(--sch-sig5,#7048e8)} .fsig5{fill:var(--sch-sig5,#7048e8)} .tsig5{fill:var(--sch-sig5,#7048e8)}
+.gnd{stroke:var(--sch-gnd,#212529)} .fgnd{fill:var(--sch-gnd,#212529)} .tgnd{fill:var(--sch-gnd,#212529)}
+.load{stroke:var(--sch-load,#868e96)} .fload{fill:var(--sch-load,#868e96)} .tload{fill:var(--sch-load,#868e96)}
+.gnd{stroke:var(--sch-ink,#212529)} .fgnd{fill:var(--sch-ink,#212529)} .tgnd{fill:var(--sch-ink,#212529)}
+</style>
+<rect class="bg" x="0" y="0" width="1440" height="1200"/>
+<rect x="20" y="20" width="1400" height="310" rx="10" class="sec"/>
+<text x="34" y="46" class="t th" text-anchor="start">1 · GÜÇ KATI  (tek 5 V adaptör → 3,3 V kartın üstünde)</text>
+<rect x="40" y="70" width="170" height="92" rx="6" class="box"/>
+<text x="50" y="94" class="t tb" text-anchor="start">5 V · 3 A adaptör</text>
+<text x="50" y="111" class="ts" text-anchor="start">5,5×2,1 mm fiş (15 W)</text>
+<text x="50" y="126" class="ts" text-anchor="start">dişi DC jak + vidalı klemens</text>
+<text x="202" y="99" class="pn" text-anchor="end">+</text>
+<text x="202" y="144" class="pn" text-anchor="end">−</text>
+<polyline points="210,95 253,95" class="w v5"/>
+<g class="ms"><circle cx="256" cy="95" r="3"/><circle cx="300" cy="95" r="3"/><line x1="258" y1="93" x2="297" y2="79"/></g>
+<text x="250" y="70" class="ts" text-anchor="start">S1 anahtar</text>
+<polyline points="303,95 345,95" class="w v5"/>
+<rect x="345" y="89" width="46" height="12" rx="2" class="cmp"/><line x1="345" y1="95" x2="391" y2="95" class="cmpl"/>
+<text x="368" y="120" class="ts" text-anchor="middle">F1 2,5 A sigorta</text>
+<polyline points="391,95 640,95" class="w v5"/>
+<circle cx="520" cy="95" r="3.6" class="fv5"/>
+<polyline points="520,95 520,122" class="w v5"/>
+<line x1="508" y1="122" x2="532" y2="122" class="cmpl"/><line x1="508" y1="129" x2="532" y2="129" class="cmpl"/>
+<text x="535" y="119" class="ts" text-anchor="start">+</text>
+<polyline points="520,129 520,150" class="w gnd"/>
+<g class="gs"><line x1="520" y1="150" x2="520" y2="160"/><line x1="511" y1="160" x2="529" y2="160"/><line x1="514" y1="164" x2="526" y2="164"/><line x1="517" y1="168" x2="523" y2="168"/></g>
+<text x="540" y="148" class="ts" text-anchor="start">C1 1000 µF / 16 V (servo darbeleri için)</text>
+<rect x="640" y="85" width="42.8" height="20" rx="10" class="fl v5"/>
+<text x="661.4" y="99" class="flt tv5" text-anchor="middle">+5 V</text>
+<text x="692.8" y="92" class="ts" text-anchor="start">Tüketiciler: 2 servo, HC-SR04, buzzer, trafik ışıkları,</text>
+<text x="692.8" y="107" class="ts" text-anchor="start">LS1-HV, D1 → ESP32 5V pini, ops. 5 V LED şerit</text>
+<polyline points="210,140 240,140" class="w gnd"/>
+<g class="gs"><line x1="240" y1="140" x2="240" y2="150"/><line x1="231" y1="150" x2="249" y2="150"/><line x1="234" y1="154" x2="246" y2="154"/><line x1="237" y1="158" x2="243" y2="158"/></g>
+<text x="40" y="200" class="t tb" text-anchor="start">Neden 12 V yok?</text>
+<text x="40" y="218" class="ts" text-anchor="start">Su devresi pompasız (yerçekimli, 0,5 L): suyu Mariotte şişesi ve musluklar yönetir. En büyük</text>
+<text x="40" y="234" class="ts" text-anchor="start">tüketici servolar olduğu için tek bir 5 V adaptör yeter; XL4015, MOSFET ve pompa</text>
+<text x="40" y="250" class="ts" text-anchor="start">diyotları gerekmez. 12 V ile su hiçbir yerde yan yana gelmez.</text>
+<text x="40" y="290" class="ts" text-anchor="start">+3V3: ESP32 kartının kendi regülatöründen → OLED, LS1-LV, R1 (buton), yağmur sensörü (≤ 150 mA)</text>
+<text x="40" y="306" class="ts" text-anchor="start">Tüm GND'ler ortak; yıldız noktası sürücü kartındaki J1 (−). Güç kabloları 18 AWG, sinyal 22–24 AWG.</text>
+<rect x="1090" y="56" width="314" height="224" rx="8" class="box2"/>
+<text x="1102" y="78" class="t tb" text-anchor="start">Akım bütçesi (en kötü durum, 5 V)</text>
+<text x="1102" y="100" class="ts" text-anchor="start">2 servo takılma anı: 2 × ≈0,7 A</text>
+<text x="1102" y="122" class="ts" text-anchor="start">ESP32 Wi-Fi tepe akımı: ≈0,3 A</text>
+<text x="1102" y="144" class="ts" text-anchor="start">Sensörler + buzzer + ışıklar: ≈0,15 A</text>
+<text x="1102" y="166" class="ts" text-anchor="start">Ops. 5 V LED şerit (50 cm): ≈0,3 A</text>
+<text x="1102" y="188" class="ts" text-anchor="start">Toplam ≈2,1 A  &lt;  3 A adaptör</text>
+<text x="1102" y="210" class="ts" text-anchor="start">→ yaklaşık %30 güvenlik payı</text>
+<text x="1102" y="232" class="ts" text-anchor="start">Servolar aynı anda takılmaz; normalde</text>
+<text x="1102" y="254" class="ts" text-anchor="start">≈0,6 A. Kamera: dizüstü USB</text>
+<text x="710.0" y="384" class="t th" text-anchor="middle">3 · DENETLEYİCİ</text>
+<text x="710.0" y="406" class="t tb" text-anchor="middle">ESP32-WROOM-32 DevKit (30/38 pin)</text>
+<rect x="590" y="420" width="240" height="520" rx="10" class="mcu"/>
+<polyline points="590,460 560,460" class="w v33"/>
+<text x="598" y="464" class="pn" text-anchor="start">3V3</text>
+<polyline points="590,510 560,510" class="w gnd"/>
+<text x="598" y="514" class="pn" text-anchor="start">GND</text>
+<polyline points="590,560 560,560" class="w sig"/>
+<text x="598" y="564" class="pn" text-anchor="start">GPIO25 · TRIG</text>
+<polyline points="590,610 560,610" class="w sig"/>
+<text x="598" y="614" class="pn" text-anchor="start">GPIO26 · ECHO</text>
+<polyline points="590,660 560,660" class="w sig"/>
+<text x="598" y="664" class="pn" text-anchor="start">GPIO27 · boş</text>
+<polyline points="590,710 560,710" class="w sig"/>
+<text x="598" y="714" class="pn" text-anchor="start">GPIO4 · FS1</text>
+<polyline points="590,760 560,760" class="w sig"/>
+<text x="598" y="764" class="pn" text-anchor="start">GPIO13 · FS2</text>
+<polyline points="590,810 560,810" class="w sig"/>
+<text x="598" y="814" class="pn" text-anchor="start">GPIO35 · BTN</text>
+<polyline points="590,860 560,860" class="w sig"/>
+<text x="598" y="864" class="pn" text-anchor="start">GPIO36 · YAĞMUR</text>
+<polyline points="830,460 860,460" class="w v5"/>
+<text x="822" y="464" class="pn" text-anchor="end">5V (VIN)</text>
+<polyline points="830,510 860,510" class="w gnd"/>
+<text x="822" y="514" class="pn" text-anchor="end">GND</text>
+<polyline points="830,560 860,560" class="w sig"/>
+<text x="822" y="564" class="pn" text-anchor="end">SERVO_L · GPIO32</text>
+<polyline points="830,610 860,610" class="w sig"/>
+<text x="822" y="614" class="pn" text-anchor="end">SERVO_R · GPIO33</text>
+<polyline points="830,660 860,660" class="w sig"/>
+<text x="822" y="664" class="pn" text-anchor="end">KIRMIZI · GPIO19</text>
+<polyline points="830,710 860,710" class="w sig"/>
+<text x="822" y="714" class="pn" text-anchor="end">SARI · GPIO18</text>
+<polyline points="830,760 860,760" class="w sig"/>
+<text x="822" y="764" class="pn" text-anchor="end">YEŞİL · GPIO23</text>
+<polyline points="830,810 860,810" class="w sig"/>
+<text x="822" y="814" class="pn" text-anchor="end">BUZZER · GPIO14</text>
+<polyline points="830,860 860,860" class="w sig"/>
+<text x="822" y="864" class="pn" text-anchor="end">SDA · GPIO21</text>
+<polyline points="830,910 860,910" class="w sig"/>
+<text x="822" y="914" class="pn" text-anchor="end">SCL · GPIO22</text>
+<text x="710.0" y="962" class="ts" text-anchor="middle">Genişletme kartına takılı · USB → dizüstü</text>
+<text x="710.0" y="978" class="ts" text-anchor="middle">(programlama + seri telemetri) · boş: 16, 17, 34</text>
+<text x="30" y="384" class="t th" text-anchor="start">2 · GİRİŞLER (sensörler)</text>
+<rect x="466.8" y="450" width="93.2" height="20" rx="10" class="fl v33"/>
+<text x="513.4" y="464" class="flt tv33" text-anchor="middle">+3V3 çıkışı</text>
+<g class="gs"><line x1="560" y1="510" x2="560" y2="520"/><line x1="551" y1="520" x2="569" y2="520"/><line x1="554" y1="524" x2="566" y2="524"/><line x1="557" y1="528" x2="563" y2="528"/></g>
+<text x="290" y="528" class="t tb" text-anchor="start">LS1 seviye dönüştürücü</text>
+<rect x="290" y="535" width="180" height="145" rx="6" class="box"/>
+<text x="296" y="564" class="pn" text-anchor="start">HV3</text>
+<text x="464" y="564" class="pn" text-anchor="end">LV3</text>
+<text x="296" y="614" class="pn" text-anchor="start">HV1</text>
+<text x="464" y="614" class="pn" text-anchor="end">LV1</text>
+<text x="296" y="664" class="pn" text-anchor="start">HV2</text>
+<text x="464" y="664" class="pn" text-anchor="end">LV2</text>
+<text x="380.0" y="578" class="ts" text-anchor="middle">BSS138 · 4 kanal</text>
+<text x="380.0" y="594" class="ts" text-anchor="middle">HV = +5 V</text>
+<text x="380.0" y="628" class="ts" text-anchor="middle">LV = +3V3</text>
+<text x="380.0" y="644" class="ts" text-anchor="middle">GND ortak</text>
+<text x="380.0" y="674" class="ts" text-anchor="middle">2. ve 4. kanal boş</text>
+<polyline points="470,560 560,560" class="w sig"/>
+<polyline points="470,610 560,610" class="w sig"/>
+<rect x="30" y="530" width="180" height="105" rx="6" class="box"/>
+<text x="40" y="547" class="t tb" text-anchor="start">HC-SR04</text>
+<text x="40" y="563" class="ts" text-anchor="start">ultrasonik mesafe</text>
+<text x="40" y="578" class="ts" text-anchor="start">VCC → +5 V</text>
+<text x="40" y="593" class="ts" text-anchor="start">GND → GND</text>
+<text x="40" y="608" class="ts" text-anchor="start">köprü altında, aşağı</text>
+<text x="204" y="564" class="pn" text-anchor="end">TRIG</text>
+<text x="204" y="614" class="pn" text-anchor="end">ECHO</text>
+<polyline points="210,560 290,560" class="w sig5"/>
+<polyline points="210,610 290,610" class="w sig5"/>
+<text x="40" y="666" class="ts" text-anchor="start">GPIO27 boş: debi sensörü yok;</text>
+<text x="40" y="682" class="ts" text-anchor="start">yağış debisi dereceli kap +</text>
+<text x="40" y="698" class="ts" text-anchor="start">kronometreyle ölçülür.</text>
+<rect x="222" y="690" width="290" height="40" rx="6" class="box"/>
+<text x="232" y="707" class="t tb" text-anchor="start">SW1 şamandıra 1 · uyarı 15 mm</text>
+<text x="232" y="725" class="ts" text-anchor="start">NO kontak: bir uç → GPIO4, diğer uç → GND</text>
+<polyline points="512,710 560,710" class="w sig"/>
+<rect x="222" y="740" width="290" height="40" rx="6" class="box"/>
+<text x="232" y="757" class="t tb" text-anchor="start">SW2 şamandıra 2 · kritik 30 mm</text>
+<text x="232" y="775" class="ts" text-anchor="start">NO kontak: bir uç → GPIO13, diğer uç → GND</text>
+<polyline points="512,760 560,760" class="w sig"/>
+<rect x="222" y="790" width="290" height="40" rx="6" class="box"/>
+<text x="232" y="807" class="t tb" text-anchor="start">SW3 buton · arıza senaryosu</text>
+<text x="232" y="825" class="ts" text-anchor="start">buton → GND; R1 10 kΩ → +3V3 (pull-up şart)</text>
+<polyline points="512,810 560,810" class="w sig"/>
+<rect x="222" y="840" width="290" height="40" rx="6" class="box"/>
+<text x="232" y="857" class="t tb" text-anchor="start">Yağmur sensörü FC-37 (başlığın altında)</text>
+<text x="232" y="875" class="ts" text-anchor="start">VCC +3V3, GND, AO → GPIO36 (VP)</text>
+<polyline points="512,860 560,860" class="w sig"/>
+<text x="930" y="384" class="t th" text-anchor="start">4 · ÇIKIŞLAR (eyleyiciler)</text>
+<polyline points="860,460 874,460" class="w v5"/>
+<polygon points="896,452 896,468 878,460" class="cmp"/><line x1="878" y1="452" x2="878" y2="468" class="cmpl"/>
+<text x="886" y="446" class="ts" text-anchor="middle">D1 1N5819</text>
+<polyline points="898,460 914,460" class="w v5"/>
+<rect x="914" y="450" width="42.8" height="20" rx="10" class="fl v5"/>
+<text x="935.4" y="464" class="flt tv5" text-anchor="middle">+5 V</text>
+<text x="964.8" y="464" class="ts" text-anchor="start">USB takılıyken çakışmayı önler</text>
+<g class="gs"><line x1="860" y1="510" x2="860" y2="520"/><line x1="851" y1="520" x2="869" y2="520"/><line x1="854" y1="524" x2="866" y2="524"/><line x1="857" y1="528" x2="863" y2="528"/></g>
+<rect x="930" y="540" width="270" height="40" rx="6" class="box"/>
+<text x="940" y="557" class="t tb" text-anchor="start">M1 servo SOL · MG90S/SG90</text>
+<text x="940" y="575" class="ts" text-anchor="start">kahve GND · kırmızı +5 V · turuncu sinyal</text>
+<polyline points="860,560 930,560" class="w sig"/>
+<rect x="930" y="590" width="270" height="40" rx="6" class="box"/>
+<text x="940" y="607" class="t tb" text-anchor="start">M2 servo SAĞ · MG90S/SG90</text>
+<text x="940" y="625" class="ts" text-anchor="start">kahve GND · kırmızı +5 V · turuncu sinyal</text>
+<polyline points="860,610 930,610" class="w sig"/>
+<rect x="930" y="640" width="270" height="140" rx="6" class="box"/>
+<text x="938" y="664" class="pn" text-anchor="start">R</text>
+<polyline points="860,660 930,660" class="w sig"/>
+<text x="938" y="714" class="pn" text-anchor="start">Y</text>
+<polyline points="860,710 930,710" class="w sig"/>
+<text x="938" y="764" class="pn" text-anchor="start">G</text>
+<polyline points="860,760 930,760" class="w sig"/>
+<text x="964" y="684" class="t tb" text-anchor="start">2 × trafik ışığı modülü (R-Y-G)</text>
+<text x="964" y="700" class="ts" text-anchor="start">sol ve sağ giriş, paralel bağlı</text>
+<text x="964" y="730" class="ts" text-anchor="start">GND ortak · dirençler modülün üstünde</text>
+<text x="964" y="746" class="ts" text-anchor="start">pin başına ≤ 20 mA (iki modül ≈ 10 mA)</text>
+<rect x="930" y="790" width="270" height="40" rx="6" class="box"/>
+<text x="940" y="807" class="t tb" text-anchor="start">BZ1 5 V aktif buzzer + Q3 2N2222</text>
+<text x="940" y="825" class="ts" text-anchor="start">GPIO14 → 1 kΩ → baz · buzzer: +5 V ↔ kolektör</text>
+<polyline points="860,810 930,810" class="w sig"/>
+<rect x="930" y="840" width="270" height="90" rx="6" class="box"/>
+<text x="938" y="864" class="pn" text-anchor="start">SDA</text>
+<text x="938" y="914" class="pn" text-anchor="start">SCL</text>
+<polyline points="860,860 930,860" class="w sig"/>
+<polyline points="860,910 930,910" class="w sig"/>
+<text x="974" y="864" class="t tb" text-anchor="start">OLED 0,96" SSD1306 I2C (0x3C)</text>
+<text x="974" y="882" class="ts" text-anchor="start">VCC → +3V3 · GND → GND</text>
+<text x="974" y="898" class="ts" text-anchor="start">DİKKAT: pin sırası modüle göre</text>
+<text x="974" y="913" class="ts" text-anchor="start">GND-VCC ya da VCC-GND olabilir!</text>
+<rect x="30" y="940" width="530" height="240" rx="8" class="box2"/>
+<text x="44" y="964" class="t tb" text-anchor="start">Renkler</text>
+<polyline points="46,984 82,984" class="w v5"/>
+<text x="92" y="988" class="ts" text-anchor="start">+5 V</text>
+<polyline points="46,1003 82,1003" class="w v33"/>
+<text x="92" y="1007" class="ts" text-anchor="start">+3,3 V</text>
+<polyline points="46,1022 82,1022" class="w gnd"/>
+<text x="92" y="1026" class="ts" text-anchor="start">GND</text>
+<polyline points="46,1041 82,1041" class="w sig"/>
+<text x="92" y="1045" class="ts" text-anchor="start">3,3 V sinyal</text>
+<polyline points="46,1060 82,1060" class="w sig5"/>
+<text x="92" y="1064" class="ts" text-anchor="start">5 V sinyal (yalnız LS1'in HV tarafı)</text>
+<text x="300" y="964" class="t tb" text-anchor="start">Altın kurallar</text>
+<text x="300" y="984" class="ts" text-anchor="start">1. Tüm GND'ler ortak olmalı.</text>
+<text x="300" y="1003" class="ts" text-anchor="start">2. Adaptör gerçekten 5 V mu? Bağlamadan</text>
+<text x="300" y="1022" class="ts" text-anchor="start">    multimetreyle ölç (4,9–5,3 V).</text>
+<text x="300" y="1041" class="ts" text-anchor="start">3. 5 V sinyal ESP32'ye doğrudan girmez (LS1).</text>
+<text x="300" y="1060" class="ts" text-anchor="start">4. Servolar ESP32'den değil sürücü</text>
+<text x="300" y="1079" class="ts" text-anchor="start">    kartından beslenir.</text>
+<text x="300" y="1098" class="ts" text-anchor="start">5. Elektronik kutusu sudan yüksekte,</text>
+<text x="300" y="1117" class="ts" text-anchor="start">    kablolarda damla döngüsü.</text>
+<text x="300" y="1136" class="ts" text-anchor="start">6. Gerilim altındayken kablo değiştirme.</text>
+</svg>
