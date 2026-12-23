@@ -488,7 +488,7 @@ function bantMetni(d) {
   if (d.mod === 'MANUEL') {
     return [baslik.split(' · ')[0] + (d.bariyer_kapali ? ' · BARİYER ELLE KAPALI' : ' · BARİYER ELLE AÇIK'), 'Manuel mod: bariyer kendiliğinden açılıp kapanmaz. Otomatik moda Komutlar bölümünden dönebilirsiniz.'];
   }
-  if (d.durum === 'IZLEME' && !yagiyorMuSimdi(d) && d.hiz_mm_s <= 0.05) return [baslik, 'Yağış yok, su çekiliyor. Yol açık; su tamamen boşalana kadar sarı ışık yanar.'];
+  if (d.durum === 'IZLEME' && !yagiyorMuSimdi(d) && d.hiz_mm_s <= 0.05) return [baslik, 'Yağış yok, su çekiliyor. Yol açık; su iyice azalana kadar sarı ışık yanar.'];
   if (d.durum !== 'YUKSEK') return [baslik, yazi];
   if (d.derinlik_mm < 26 && !yagiyorMuSimdi(d)) return [baslik, 'Yağmur durdu. Suyun yeniden yükselmediği 10 saniye izlenip yol kendiliğinden açılacak.'];
   if (d.acilma_s) return [baslik, 'Su çekiliyor. 26 mm’nin altına inince yol kendiliğinden açılacak; yaklaşık ' + sureYazi(d.acilma_s) + ' kaldı.'];
