@@ -215,7 +215,7 @@ path.kapali-yanip { animation: kapaliYanip 1s steps(2) infinite; }
     <div><h3 id="bant-baslik">—</h3><p id="bant-yazi">Veri bekleniyor…</p></div>
     <div class="bant-sag">
       <div><b id="b-der">—</b><span>su derinliği</span></div>
-      <div><b id="b-eta">—</b><span>kritiğe kalan</span></div>
+      <div><b id="b-eta">—</b><span id="b-eta-ad">kritiğe kalan</span></div>
       <div><b id="b-risk">—</b><span>risk / 100</span></div>
     </div>
   </section>
@@ -480,14 +480,30 @@ function ey(id, metin, renk) { $(id).textContent = metin; $(id + '-k').style.set
 function nok(id, cls) { $(id).className = 'd ' + (cls || ''); }
 function yagiyorMu(d) { return (d.sim_debi_lpm ?? 0) > 0.001 || (d.yagmur_adc !== undefined && d.yagmur_adc < 3000); }
 
+function yagiyorMuSimdi(d) { return d.sim_debi_lpm !== undefined ? d.sim_debi_lpm > 0.001 : yagiyorMu(d); }
+function sureYazi(s) { return s < 90 ? Math.ceil(s / 10) * 10 + ' s' : Math.round(s / 60) + ' dk'; }
+// ust banttaki baslik ve aciklama: yol neden kapali, ne zaman acilacak
+function bantMetni(d) {
+  const [baslik, yazi] = METIN[d.durum];
+  if (d.mod === 'MANUEL') {
+    return [baslik.split(' · ')[0] + (d.bariyer_kapali ? ' · BARİYER ELLE KAPALI' : ' · BARİYER ELLE AÇIK'), 'Manuel mod: bariyer kendiliğinden açılıp kapanmaz. Otomatik moda Komutlar bölümünden dönebilirsiniz.'];
+  }
+  if (d.durum === 'IZLEME' && !yagiyorMuSimdi(d) && d.hiz_mm_s <= 0.05) return [baslik, 'Yağış yok, su çekiliyor. Yol açık; su tamamen boşalana kadar sarı ışık yanar.'];
+  if (d.durum !== 'YUKSEK') return [baslik, yazi];
+  if (d.derinlik_mm < 26 && !yagiyorMuSimdi(d)) return [baslik, 'Yağmur durdu. Suyun yeniden yükselmediği 10 saniye izlenip yol kendiliğinden açılacak.'];
+  if (d.acilma_s) return [baslik, 'Su çekiliyor. 26 mm’nin altına inince yol kendiliğinden açılacak; yaklaşık ' + sureYazi(d.acilma_s) + ' kaldı.'];
+  if (!yagiyorMuSimdi(d)) return [baslik, 'Yağmur durdu ama su hâlâ yüksek. 26 mm’nin altına inince yol kendiliğinden açılacak.'];
+  return [baslik, yazi];
+}
+
 function ciz(d) {
   son = d;
   const s = d.durum, skor = d.risk ?? 0;
   const bant = $('bant'); bant.dataset.s = s;
-  $('bant-ikon').innerHTML = IKON[s]; $('bant-baslik').textContent = METIN[s][0]; $('bant-yazi').textContent = METIN[s][1];
+  $('bant-ikon').innerHTML = IKON[s]; const [bantB, bantY] = bantMetni(d); if ($('bant-baslik').textContent !== bantB) $('bant-baslik').textContent = bantB; if ($('bant-yazi').textContent !== bantY) $('bant-yazi').textContent = bantY;
   $('b-der').textContent = f1(d.derinlik_mm);
   const etaYazi = d.derinlik_mm >= 30 ? 'aşıldı' : (d.eta_s === null || d.eta_s === undefined ? '—' : (d.eta_s > 600 ? '> 10 dk' : d.eta_s + ' s'));
-  $('b-eta').textContent = etaYazi; $('b-risk').textContent = skor;
+  $('b-eta').textContent = d.acilma_s ? '≈ ' + sureYazi(d.acilma_s) : etaYazi; $('b-eta-ad').textContent = d.acilma_s ? 'yolun açılmasına' : 'kritiğe kalan'; $('b-risk').textContent = skor;
   $('skor').textContent = skor;
   $('yay').setAttribute('stroke-dasharray', skor + ' 100');
   $('yay').setAttribute('stroke', skor >= 70 ? RENK.YUKSEK : skor >= 40 ? RENK.IZLEME : RENK.NORMAL);

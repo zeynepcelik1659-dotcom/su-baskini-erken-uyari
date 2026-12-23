@@ -39,6 +39,7 @@ import uvicorn
 import shutil
 
 import rota as rota_motoru
+from acilma import AcilmaTahmini
 from fastapi import Body, FastAPI, HTTPException, Request, WebSocket, WebSocketDisconnect
 from fastapi.responses import FileResponse, JSONResponse, Response
 from fastapi.staticfiles import StaticFiles
@@ -170,6 +171,7 @@ DONGU = None
 KAYIT = None
 KAYNAK = None
 KAMERA = None
+ACILMA = AcilmaTahmini()
 
 
 def risk_skoru(d):
@@ -231,6 +233,8 @@ def isle(satir):
         return
     d["sunucu_t"] = time.time()
     d["risk"] = risk_skoru(d)
+    acilma = ACILMA.ekle(d["sunucu_t"], d.get("derinlik_mm"))
+    d["acilma_s"] = acilma if d["durum"] == "YUKSEK" and d.get("mod") != "MANUEL" else None
     with SON_KILIT:
         onceki = dict(SON)
         SON.clear()

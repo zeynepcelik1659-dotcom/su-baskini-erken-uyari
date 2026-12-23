@@ -25,7 +25,7 @@ pip install -r requirements.txt
 python sunucu.py --kaynak simulasyon
 ```
 
-Tarayıcıda http://localhost:8000 adresini açın ve sokak görünümünün üstündeki **Şiddetli** düğmesine basın. Yaklaşık bir dakika içinde su yükselir, yol kapanır ve harita alternatif güzergâha geçer.
+Tarayıcıda http://localhost:8000 adresini açın ve sokak görünümünün üstündeki **Şiddetli** düğmesine basın. Yaklaşık bir dakika içinde su yükselir, yol kapanır ve harita alternatif güzergâha geçer. **Yok** düğmesine basınca su çekilir ve yol bir dakika içinde kendiliğinden açılır; üstteki şerit ne kadar kaldığını yazar.
 
 ## Panel
 
@@ -43,7 +43,7 @@ Başka bir şehir için [gercek_harita_uret.py](sunucu/harita/gercek_harita_uret
 
 ![3D baskılı alt geçit maketi](docs/maket.png)
 
-30 × 19 × 12 cm'lik şeffaf kutuya sığan, 3D yazıcıda basılan pompasız maket. Yağmur 0,5 litrelik bir şişeden damlar, su yerçekimiyle boşalır.
+30 × 19 × 12 cm'lik şeffaf kutuya sığan, 3D yazıcıda basılan pompasız maket. Yağmur 0,5 litrelik bir şişeden damlar, su yerçekimiyle boşalır. Yağış sürerken tahliye musluğu kısık durur; yağış bitince musluğu açın, yoksa suyun çekilmesi ve yolun açılması birkaç dakika sürer.
 
 1. Parçaları basın: `baski/stl/`. Sipariş listesi: `baski/malzeme_listesi_baski.csv`.
 2. `firmware/baskili/su_baskini_baskili/` yazılımını ESP32'ye yükleyin (Arduino IDE 2; ESP32Servo, Adafruit SSD1306, Adafruit GFX).
@@ -58,7 +58,7 @@ Paneli aynı Wi-Fi'deki telefonda açmak için sunucuyu `--ag` ile başlatın. P
 
 ```powershell
 cd sunucu
-python test_karar.py   # 180 sanal deney: yol zamanında kapanıyor, su yükselirken açılmıyor
+python test_karar.py   # 340 sanal deney: yol zamanında kapanıyor, su yükselirken açılmıyor, yağış bitince açılıyor
 python rota.py         # maket ve gerçek haritada güzergâh, tek yön denetimi
 python simulasyon.py   # yağış şiddetine göre kapanma süreleri
 ```

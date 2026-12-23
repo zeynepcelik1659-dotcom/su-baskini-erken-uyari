@@ -8,8 +8,9 @@ Fizik (KOMPAKT pompasiz maket, 30 x 19 x 12 cm kutu, 0,5 L sise):
             Hafif %14 (~0,03 L/dk), orta %64 (~0,14 L/dk), siddetli %100 (~0,22 L/dk). Gercek makette musluk elle
             acilir; simulasyonda "YAGIS 0..100" komutu musluk acikligidir (yalniz simulasyon). Sise ~0,44 L sabit
             akis verir, bitince yagis durur; bos siseyle yeni YAGIS komutu siseyi yeniden doldurur (ekip doldurdu).
-  tahliye : tabandaki 4 mm ek + kismen acik tahliye muslugu; debi yercekimiyle ~0,03 L/dk (derinlikle biraz artar),
-            toplama kabinda birikir.
+  tahliye : tabandaki 4 mm ek + tahliye muslugu; debi yercekimiyle, derinlikle biraz artar, toplama kabinda birikir.
+            Yagis surerken musluk kisik (~0,03 L/dk), yagis bitince sonuna kadar acik (~0,15 L/dk) kabul edilir.
+            Gercek makette muslugu ekip acar; kisik birakilirsa suyun cekilmesi ve yolun acilmasi dakikalar surer.
   Su yalniz 100 mm genisligindeki hendekte birikir; yukseldikce rampalar yuzeyi buyutur:
   15 mm = 0,11 L, 30 mm = 0,29 L.
 
@@ -25,7 +26,8 @@ UYARI, KRITIK, HIST = 15.0, 30.0, 4.0
 ETA_KAPAT, HIZ_IZLEME, INDIRME = 20.0, 0.5, 10.0
 HIZ_DURGUN = 0.05            # mm/s: bunun ustu yukselis sayilir; su yukselirken kapali yol yeniden acilmaz
 YAGIS_MAKS_MM3_S = 3667.0    # musluk tam acikken yagis debisi: 0,22 L/dk (kalibrasyonda olculur)
-TAHLIYE_MM3_S = 500.0        # tahliye kapasitesi ~0,03 L/dk (tahliye muslugu ile ayarlanir)
+TAHLIYE_MM3_S = 500.0        # yagis surerken tahliye ~0,03 L/dk (tahliye muslugu kisik)
+TAHLIYE_ACIK_MM3_S = 2500.0  # yagis bitince tahliye ~0,15 L/dk (tahliye muslugu acik)
 TAHLIYE_DUSU_MM = 40.0       # alt gecit yolundan toplama kabina hortum dusu
 SISE_ML, SISE_KULLANILIR_ML = 500.0, 440.0   # 0,5 L sise; hava borusu ucunun altindaki ~60 mL sabit akis vermez
 
@@ -101,7 +103,8 @@ class SanalDugum:
             yagis = max(0, self.yagis)
             bos = self.sise <= SISE_ML - SISE_KULLANILIR_ML
             q_giris = 0.0 if bos else YAGIS_MAKS_MM3_S * yagis / 100.0
-            q_cikis = TAHLIYE_MM3_S * math.sqrt((self.su + TAHLIYE_DUSU_MM) / TAHLIYE_DUSU_MM) if self.su > 0.05 else 0.0
+            tahliye = TAHLIYE_MM3_S if q_giris > 0 else TAHLIYE_ACIK_MM3_S
+            q_cikis = tahliye * math.sqrt((self.su + TAHLIYE_DUSU_MM) / TAHLIYE_DUSU_MM) if self.su > 0.05 else 0.0
             self.sise = max(0.0, self.sise - q_giris * dt / 1000.0)
             self.kap += q_cikis * dt / 1000.0
             hedef_islak = min(1.0, q_giris / 900.0)
