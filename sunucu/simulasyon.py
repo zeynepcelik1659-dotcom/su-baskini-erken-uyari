@@ -7,7 +7,7 @@ Fizik (KOMPAKT pompasiz maket, 30 x 19 x 12 cm kutu, 0,5 L sise):
   yagis   : 0,5 L Mariotte sisesi sabit basinc verir; debi = en fazla 0,22 L/dk x musluk acikligi (%).
             Hafif %14 (~0,03 L/dk), orta %64 (~0,14 L/dk), siddetli %100 (~0,22 L/dk). Gercek makette musluk elle
             acilir; simulasyonda "YAGIS 0..100" komutu musluk acikligidir (yalniz simulasyon). Sise ~0,44 L sabit
-            akis verir, bitince yagis durur; bos siseyle yeni YAGIS komutu siseyi yeniden doldurur (ekip doldurdu).
+            akis verir, bitince yagis durur. Durmus yagis yeniden baslatilinca sise dolu kabul edilir (ekip doldurdu).
   tahliye : tabandaki 4 mm ek + tahliye muslugu; debi yercekimiyle, derinlikle biraz artar, toplama kabinda birikir.
             Yagis surerken musluk kisik (~0,03 L/dk), yagis bitince sonuna kadar acik (~0,15 L/dk) kabul edilir.
             Gercek makette muslugu ekip acar; kisik birakilirsa suyun cekilmesi ve yolun acilmasi dakikalar surer.
@@ -75,8 +75,9 @@ class SanalDugum:
                     self.ariza = max(0, min(3, int(a)))
                     self.donmus_us = self.son_us
                 elif k == "YAGIS":
+                    duruyordu = self.yagis <= 0 or self.sise < SISE_ML - SISE_KULLANILIR_ML + 5
                     self.yagis = max(-1, min(100, int(a)))
-                    if self.yagis > 0 and self.sise < SISE_ML - SISE_KULLANILIR_ML + 5:
+                    if self.yagis > 0 and duruyordu:
                         self.sise, self.kap = SISE_ML, 0.0      # ekip siseyi kaptaki suyla yeniden doldurdu
                 elif k == "MOD":
                     self.manuel = a.upper() == "MANUEL"

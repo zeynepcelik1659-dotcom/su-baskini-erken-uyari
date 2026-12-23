@@ -60,4 +60,11 @@ if __name__ == "__main__":
         assert not hata or max(hata) <= 25, "açılma tahmini 25 s'den fazla yanıldı"
         print("musluk %%%d, kapandıktan %d s sonra yağış durdu: en geç %.0f s'de açıldı, tahmin en fazla %.0f s yanıldı"
               % (vana, bekle, max(s[0] for s in sonuc), max(hata or [0])))
+    d, kapanma = SanalDugum(tohum=1), 0
+    for _ in range(3):                      # arka arkaya deneme: her siddetli yagista yol kapanmali, sonra acilmali
+        d.komut("YAGIS 100")
+        kapanma += any([d.adim(0.5)["bariyer_kapali"] for _ in range(160)])
+        d.komut("YAGIS 0")
+        assert not [d.adim(0.5)["bariyer_kapali"] for _ in range(400)][-1], "yol yeniden açılmadı"
+    assert kapanma == 3, "tekrarlanan yağışta yol kapanmadı"
     print("KARAR TESTLERI GECTI")
