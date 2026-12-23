@@ -29,7 +29,8 @@ Tarayıcıda http://localhost:8000 adresini açın ve sokak görünümünün üs
 
 ## Panel
 
-- **Sokak görünümü:** alt geçide bakan bir yol kamerasının göreceği sahne. Yağmurun şiddeti, su seviyesi (maketle aynı 1:87 ölçekte), bariyerler, trafik ışığı ve mesaj panosu canlı veriden gelir; bina ve araçlar canlandırmadır. Kütüphane kullanmadan Canvas ile çizilir ([sokak.js](sunucu/static/sokak.js)).
+- **Sokak görünümü:** alt geçide bakan bir yol kamerasının göreceği 3B sahne. Yağmurun şiddeti, su seviyesi (maketle aynı 1:87 ölçekte), bariyerler, trafik ışığı, siren ve mesaj panosu canlı veriden gelir; bina, araç ve yayalar canlandırmadır. Islak yolun ve suyun yansımaları her karede yeniden hesaplanır; dokular ve modeller tarayıcıda üretilir, hazır resim ya da model kullanılmaz ([sokak3b/](sunucu/static/sokak3b)).
+  WebGL2 desteklemeyen ya da ekran kartı yetmeyen bilgisayarda panel kendiliğinden daha hafif bir 2B çizime geçer. Bu çizimi elle açmak için adresin sonuna `?sokak=duz` ekleyin.
 - **Gerçek harita:** Ankara'da Kuğulu Alt Geçidi çevresi, 1024 kavşak ve 1555 yol. Başlangıç (A) ve hedef (B) işaretleri sürüklenebilir. İnternetsiz kullanım için bir kez `python leaflet_indir.py` çalıştırın; yol ağı o zaman harita resmi olmadan çizilir.
 - **Dijital ikiz, grafik, olay günlüğü, komutlar:** alt geçidin kesiti, son 10 dakika, bariyerin elle yönetimi, arıza senaryoları, CSV indirme.
 
@@ -73,4 +74,4 @@ python simulasyon.py   # yağış şiddetine göre kapanma süreleri
 
 ## Kaynaklar
 
-Harita verisi © [OpenStreetMap](https://www.openstreetmap.org/copyright) katkıda bulunanlar, ODbL 1.0. Harita çizimi: [Leaflet](https://leafletjs.com).
+Harita verisi © [OpenStreetMap](https://www.openstreetmap.org/copyright) katkıda bulunanlar, ODbL 1.0. Harita çizimi: [Leaflet](https://leafletjs.com). 3B çizim: [three.js](https://threejs.org) 0.187 (MIT); gereken kısmı `sokak3b/three-secki.min.js` dosyasında depoya eklendi, internet gerektirmez.

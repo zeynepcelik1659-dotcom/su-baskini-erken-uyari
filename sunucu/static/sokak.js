@@ -1,5 +1,8 @@
 /*
- * Yağmurlu sokak görünümü.
+ * Yağmurlu sokak görünümü, düz (2B) çizim.
+ *
+ * Panel önce sokak3b/ klasöründeki 3B sahneyi açar. Tarayıcıda WebGL2 yoksa, ekran kartı yetmezse ya da adres
+ * ?sokak=duz ile bitiyorsa bu çizim kullanılır.
  *
  * Alt geçide bakan bir yol kamerasının göreceği sahneyi canlı telemetriye göre çizer: yağmurun şiddeti, su seviyesi,
  * bariyerler, trafik ışığı, siren lambası, mesaj panosu ve araçlar gerçek veriden gelir. Bina ve araçlar canlandırmadır.
@@ -34,6 +37,12 @@
   function sisli(c, z, guc = 1) {                      // uzaktaki renkler sise karışır
     const t = kis((z - 14) / 165, 0, 1) ** 0.75 * 0.92 * guc;
     return renk(ara(c[0], SIS[0], t), ara(c[1], SIS[1], t), ara(c[2], SIS[2], t));
+  }
+
+  /** Telemetriyi sahnenin anladığı hale çevirir: yağış 0-1, su mm, yol kapalı mı, durum */
+  function oku(d) {
+    const yagis = d.sim_vana !== undefined ? ((d.sim_debi_lpm || 0) > 0.001 ? d.sim_vana / 100 : 0) : (d.yagmur_adc !== undefined && d.yagmur_adc < 3000 ? kis((3400 - d.yagmur_adc) / 2400, 0.25, 1) : 0);
+    return { yagis, su: kis(d.derinlik_mm || 0, 0, 80), kapali: !!d.bariyer_kapali, durum: d.durum || 'NORMAL' };
   }
 
   function kur(cv) {
@@ -448,12 +457,9 @@
     requestAnimationFrame(dongu);
 
     return {
-      guncelle(d) {
-        const yag = d.sim_vana !== undefined ? ((d.sim_debi_lpm || 0) > 0.001 ? d.sim_vana / 100 : 0) : (d.yagmur_adc !== undefined && d.yagmur_adc < 3000 ? kis((3400 - d.yagmur_adc) / 2400, 0.25, 1) : 0);
-        hedef.yagis = yag; hedef.su = kis(d.derinlik_mm || 0, 0, 80); hedef.kapali = !!d.bariyer_kapali; hedef.durum = d.durum || 'NORMAL';
-      },
+      guncelle(d) { Object.assign(hedef, oku(d)); },
     };
   }
 
-  window.Sokak = { kur, OLCEK };
+  window.Sokak = { kur, oku, OLCEK };
 })();

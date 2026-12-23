@@ -162,7 +162,9 @@ a { color: var(--su); font-weight: 600; }
 .h-pin.b { background: #132235; } .h-pin b { transform: rotate(45deg); color: #fff; font: 800 12px var(--f); }
 .sokak-kutu { position: relative; flex: 1; min-height: 380px; border-radius: 12px; overflow: hidden; background: #1b2534; }
 #sokak { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.sokak-bekle { position: absolute; inset: 0; display: grid; place-items: center; background: #141b25; color: #9fb0c2; font-size: .9rem; } .sokak-bekle[hidden] { display: none; }
 .sokak-bilgi { position: absolute; left: 12px; top: 12px; background: rgba(8, 14, 22, .72); color: #e9f1f8; border-radius: 10px; padding: 7px 12px; font-size: .8rem; line-height: 1.35; }
+@media (max-width: 700px) { .sokak-bilgi { top: auto; bottom: 12px; } }
 .sokak-bilgi b { display: block; font: 700 1.25rem var(--m); }
 .sokak-not { margin: 8px 0 0; color: var(--soluk); font-size: .8rem; }
 .sokak-k .h-baslik button { padding: 4px 10px; font-size: .8rem; } .sokak-k .h-baslik button.secili { background: var(--su); border-color: var(--su); color: #fff; }
@@ -224,7 +226,7 @@ path.kapali-yanip { animation: kapaliYanip 1s steps(2) infinite; }
       <div class="sira" id="sokak-yagis" hidden><span class="alt">Yağmur</span><button data-k="YAGIS 0">Yok</button><button data-k="YAGIS 14">Hafif</button><button data-k="YAGIS 64">Orta</button><button data-k="YAGIS 100">Şiddetli</button></div>
     </div>
     <div class="sokak-kutu"><canvas id="sokak" role="img" aria-label="Alt geçide bakan yağmurlu sokak canlandırması; su seviyesi, bariyer, ışık ve pano canlı veriye göre değişir"></canvas>
-      <div class="sokak-bilgi"><b id="sk-su">—</b><span id="sk-alt">veri bekleniyor</span></div></div>
+      <div class="sokak-bekle" id="sk-bekle">Sokak görünümü hazırlanıyor…</div><div class="sokak-bilgi"><b id="sk-su">—</b><span id="sk-alt">veri bekleniyor</span></div></div>
     <p class="alt sokak-not">Yağmur, su seviyesi, bariyer, ışık ve pano sensör verisinden gelir; bina ve araçlar canlandırmadır.</p>
   </section>
 
@@ -396,7 +398,23 @@ const RENK = { NORMAL: '#10b26c', IZLEME: '#f59e0b', YUKSEK: '#ef4444' };
 const f1 = (v, s = ' mm') => v === null || v === undefined ? '—' : Number(v).toFixed(1).replace('.', ',') + s;
 const virg = (v, n = 2) => Number(v).toFixed(n).replace('.', ',');
 let son = null, oncekiDurum = null, noktalar = [];
-const sokak = window.Sokak ? Sokak.kur($('sokak')) : null;
+// sokak görünümü: 3B sahne; açılamazsa düz çizim (sokak.js)
+let sokak = null;
+function sokakDuz(neden) {
+  if (sokak && sokak.duz) return;
+  if (neden) console.warn('3B sokak görünümü yerine düz çizim kullanılıyor:', neden);
+  const eski = $('sokak'), yeni = eski.cloneNode(); eski.replaceWith(yeni);
+  sokak = Object.assign(Sokak.kur(yeni), { duz: true }); if (son) sokak.guncelle(son); $('sk-bekle').hidden = true;
+}
+(async () => {
+  if (new URLSearchParams(location.search).get('sokak') === 'duz') return sokakDuz();
+  try {
+    await new Promise((r) => setTimeout(r, 400));      // önce veriler ve harita gelsin
+    const { kur } = await import('/static/sokak3b/sahne.js'), s = kur($('sokak'), { bozulunca: sokakDuz });
+    sokak = { guncelle: (d) => s.guncelle(Sokak.oku(d)) }; if (son) sokak.guncelle(son);
+    await s.hazir; $('sk-bekle').hidden = true;
+  } catch (h) { sokakDuz(h); }
+})();
 
 // tema (yalniz bu tarayicida hatirlanir)
 try { const t = localStorage.getItem('panel-tema'); if (t) document.documentElement.dataset.tema = t; } catch (e) {}
